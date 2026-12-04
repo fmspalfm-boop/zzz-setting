@@ -1,0 +1,3618 @@
+{
+ "updated": "2026-12-05",
+ "elements": [
+  {
+   "name": "물리",
+   "color": "#FFD966"
+  },
+  {
+   "name": "불",
+   "color": "#E06666"
+  },
+  {
+   "name": "얼음",
+   "color": "#9FC5E8"
+  },
+  {
+   "name": "전기",
+   "color": "#6FA8DC"
+  },
+  {
+   "name": "에테르",
+   "color": "#D5A6BD"
+  },
+  {
+   "name": "바람",
+   "color": "#93C47D"
+  }
+ ],
+ "roles": [
+  "이상",
+  "강공",
+  "격파",
+  "명파",
+  "지원",
+  "방어",
+  "단조"
+ ],
+ "sheets": [
+  {
+   "id": "graduate",
+   "short": "졸업셋팅",
+   "title": "젠레스 존 제로 졸업셋팅 3.3V",
+   "notes": [
+    "1. 마을 스탯창 기준 (3돌파, 5돌파의 스킬 레벨 +2는 미포함)",
+    "2. S급 캐릭터는 명전, A급 캐릭터는 풀돌풀재 기준",
+    "3. 스킬 빌드업 순서: 올스킬 7 (스킬 레벨 1 제외) → 중요한 스킬 9 → 중요한 스킬 12 or 11 → 올스킬작",
+    "4. 격파 캐릭터들은 대부분 디스크 4세트에 \"산림의 왕\" 착용 → 치확 50% 이상 달성을 최우선 목표로(*남궁우, 단조 파티 제외)",
+    "5. 한정 딜러 명전 기준 졸업셋팅 기준의 80% 정도만 만족해도 엔컨 클리어(폴리크롬 보상 컷)는 충분히 가능함"
+   ],
+   "fields": [
+    {
+     "key": "role",
+     "label": "특성"
+    },
+    {
+     "key": "skillLevels",
+     "label": "스킬 레벨 (평,회,지,특,궁)"
+    },
+    {
+     "key": "position",
+     "label": "포지션"
+    },
+    {
+     "key": "engines",
+     "label": "W-엔진"
+    },
+    {
+     "key": "set4",
+     "label": "4세트"
+    },
+    {
+     "key": "set2",
+     "label": "2세트"
+    },
+    {
+     "key": "main4",
+     "label": "4번"
+    },
+    {
+     "key": "main5",
+     "label": "5번"
+    },
+    {
+     "key": "main6",
+     "label": "6번"
+    },
+    {
+     "key": "subStats",
+     "label": "유효 부옵션"
+    },
+    {
+     "key": "keyMindscape",
+     "label": "핵심 돌파"
+    },
+    {
+     "key": "statTarget",
+     "label": "주옵"
+    },
+    {
+     "key": "crit",
+     "label": "치명타"
+    },
+    {
+     "key": "note",
+     "label": "기타"
+    }
+   ],
+   "characters": [
+    {
+     "name": "레미엘",
+     "color": "#FFAEAD",
+     "faction": "다야트 결사단",
+     "image": "images/portraits/4c4d6cfad900.webp",
+     "factionImage": "images/factions/5fda5e1fd1c4.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "12,1,12,12,12",
+      "position": "서브 이상 딜러\n+ 서포터\n(이상)",
+      "engines": "돌아온 날개의 시[전엔]\n쌍둥이의 눈물",
+      "set4": "깃털에 얽힌 맹세",
+      "set2": "호르몬/고요별\n블루스/카재",
+      "main4": "이상 마스터리",
+      "main5": "공격력",
+      "main6": "공격력",
+      "subStats": "이상 마스터리\n공격력%\n공격력",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 3950~4000\n이상마 420",
+      "note": "공 4000 이후로는 이상마만 유효옵\n세팅 시 공 4000에 최대한 가깝게\n(넘지 않도록) 맞춘뒤 이상마 파밍\n단 공 4000 넘어도 큰 손해는 아님"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "role": "이상"
+    },
+    {
+     "name": "세베리안",
+     "color": "#93C47D",
+     "faction": "도시 관리부",
+     "image": "images/portraits/3ddc34268f78.webp",
+     "factionImage": "images/factions/1ef5e34c086e.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,11,11,11,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "금단의 감옥[전엔]\n기계 심장에 내린 씨앗[시드]\n유황석[11호]\n열망의 악센트",
+      "set4": "여명의 꽃",
+      "set2": "복어 일렉트로\n딱따구리 일렉트로\n나뭇가지 검의 노래",
+      "main4": "치명타 확률",
+      "main5": "관통률\n공격력",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 2600\n공 3100\n(5번 주옵 공퍼)",
+      "crit": "80 / 160",
+      "note": "추가 치확 전엔 20%\n전엔이 없다면 마을 치확을 100에\n가깝게 맞출 것"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      },
+      "main5": {
+       "bold": true
+      }
+     },
+     "element": "바람",
+     "role": "강공"
+    },
+    {
+     "name": "록시",
+     "color": "#93C47D",
+     "faction": "로스캘리퍼 플린트 공방",
+     "image": "images/portraits/bdbc3815a615.webp",
+     "factionImage": "images/factions/bddc3ab3a379.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "1,1,12,12,12",
+      "position": "서포터\n(단조, 강공, 명파)",
+      "engines": "진홍달의 은관[전엔]\n스팀 오븐\n헬파이어 기어",
+      "set4": "붉은 날개의 야상곡\n(w/ 단조)\n산림의 왕",
+      "set2": "스윙 재즈/달빛 기사",
+      "main4": "치명타 확률",
+      "main5": "관통률\n바람 피해\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "치확\n공격력%\n관통수치",
+      "keyMindscape": "2026-01-02 00:00:00",
+      "crit": "치확 76\n(전엔 기준)",
+      "note": "디스크는 고요,산림,스윙 4셋 중 택1\n스윙+달빛+딱따 222 셋으로도 무방함"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "바람",
+     "role": "격파"
+    },
+    {
+     "name": "벨리나",
+     "color": "#93C47D",
+     "faction": "로스캘리퍼 외무전략국",
+     "image": "images/portraits/a30c0ddc8453.webp",
+     "factionImage": "images/factions/51d33b73346b.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "7,1,9,12,12",
+      "position": "오프필드 시너지\n이상 딜러",
+      "engines": "영롱한 금빛 마음[전엔]\n쌍둥이의 눈물\n둥둥 메아리",
+      "set4": "울부짖는 살롱\n고요 속의 별",
+      "set2": "스윙 재즈/달빛 기사",
+      "main4": "이상 마스터리",
+      "main5": "바람 피해\n관통률\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 2400\n공 2900\n(5번 주옵 공퍼)\n이상마 360",
+      "note": "에너지 회복 주옵 엔진 착용 가능\n3.0 이벤트 엔진은 효율 나쁨"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "바람",
+     "role": "이상"
+    },
+    {
+     "name": "S. 빌리",
+     "color": "#FFD966",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/88f691edc9c0.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "11,7,7,12,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "별빛 기사의 가면[전엔]\n청명의 보금자리[의현]\n푸른 물결의 솥\n기변의 큐브",
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로\n송곳니 메탈",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "물리 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력%\n공격력%(후순위)",
+      "keyMindscape": "1. 2. 6",
+      "statTarget": "체력 18000",
+      "crit": "68 / 130",
+      "note": "추가 치확 계산법\n전엔 20% + 운규 12% = 32%"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "명파"
+    },
+    {
+     "name": "수나",
+     "color": "#FFD966",
+     "faction": "AOD",
+     "image": "images/portraits/25ab1955c0b4.webp",
+     "factionImage": "images/factions/dc73e80c6ba4.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "7,1,11,12,9",
+      "position": "강공 서포터",
+      "engines": "사유로 빚은 노래[전엔]\n호전적인 꽝꽝이[루시]\n내 맘대로 게임 볼",
+      "set4": "달빛 기사의 칭송",
+      "set2": "스윙 재즈\n산림의 왕\n(아리아와 사용 시)",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복",
+      "subStats": "공격력 %\n공격력",
+      "keyMindscape": "2026-01-02 00:00:00",
+      "statTarget": "공 3500",
+      "note": "공 3500에 미치지 못하더라도\n스윙 2셋 사용 추천\n아리아 파티에서 격파가 없을 시\n6번 충격력 고려 가능"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "이상 서포터\n(w/AOD)"
+     },
+     "element": "물리",
+     "role": "지원"
+    },
+    {
+     "name": "엽빛나",
+     "color": "#FFD966",
+     "faction": "운규산",
+     "image": "images/portraits/5b8b997fff18.webp",
+     "factionImage": "images/factions/e518851b826f.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,7,9,12,12",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "구름을 헤친 빛[전엔]\n순결한 희생[0호 엔비]\n유황석[11호]\n별빛 엔진",
+      "set4": "물빛 노랫소리",
+      "set2": "나뭇가지 검의 노래\n호르몬/고요별\n복어 일렉트로",
+      "main4": "치명타 피해\n공격력",
+      "main5": "공격력\n물리 피해\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%\n관통 수치(후순위)",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 3000\n공 3500\n(5번 주옵 공퍼)",
+      "crit": "50 / 200",
+      "note": "마을 치확 50% 이상일 경우 만치확"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "강공"
+    },
+    {
+     "name": "다이아린",
+     "color": "#FFD966",
+     "faction": "검은가지",
+     "image": "images/portraits/ad3fa64b3696.webp",
+     "factionImage": "images/factions/0dd1786c6f25.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "11,7,11,12,11",
+      "position": "서포터\n(강공, 명파)",
+      "engines": "지난밤의 전화[전엔]\n수석 조수[노르마]\n헬파이어 기어[콜레다]\n스팀오븐",
+      "set4": "산림의 왕",
+      "set2": "달빛 기사/스윙 재즈\n딱따구리 일렉트로\n쇼크스타 디스코\n(치확 100% 달성 시)",
+      "main4": "치명타 확률",
+      "main5": "물리 피해\n관통률\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 2",
+      "crit": "치확 100",
+      "note": "대체 엔진 사용 시\n치확 80 이상 권장"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "격파"
+    },
+    {
+     "name": "앨리스",
+     "color": "#FFD966",
+     "faction": "괴담방",
+     "image": "images/portraits/d7767c212d1e.webp",
+     "factionImage": "images/factions/0852f98bd073.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "12,7,7,11,11",
+      "position": "온필드 메인\n이상 딜러",
+      "engines": "완벽하게 단조된 별[전엔]\n예리한 집게칼[제인]\n감입 컴파일러[그레이스]\n쌍둥이의 눈물",
+      "set4": "송곳니 메탈",
+      "set2": "파에톤의 노래\n블루스/카재/깃털\n복어 일렉트로",
+      "main4": "이상 마스터리",
+      "main5": "물리 피해(비전엔)\n공격력\n관통률",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 2",
+      "statTarget": "공 2900\n공 3400\n(5번 주옵 공퍼)\n이상마 320",
+      "note": "정석 2세트는 파에톤의 노래지만\n유즈하와 사용 시 다른 디스크\n사용도 무방"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "이상"
+    },
+    {
+     "name": "유즈하",
+     "color": "#FFD966",
+     "faction": "괴담방",
+     "image": "images/portraits/50a49bea108c.webp",
+     "factionImage": "images/factions/0852f98bd073.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "12,1,9,12,12",
+      "position": "서포터\n(이상)",
+      "engines": "너구리의 7단 변신[전엔]\n사유로 빚은 노래[수나]\n흐느끼는 요람[리나]\n호전적인 꽝꽝이[루시]",
+      "set4": "달빛 기사의 칭송\n고요 속의 별\n자유의 블루스\n(2돌 이상)",
+      "set2": "파에톤의 노래",
+      "main4": "공격력\n이상 마스터리",
+      "main5": "공격력",
+      "main6": "이상 장악력",
+      "subStats": "공격력%\n이상 마스터리",
+      "keyMindscape": "1, 2",
+      "statTarget": "공 3000\n이상 장악력 171",
+      "note": "공격력 3000 달성 후에는\n이상마에 투자\n고요별 or 블루스 4셋은\n2지원 조합에서만"
+     },
+     "styles": {
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "지원"
+    },
+    {
+     "name": "카이사르",
+     "color": "#FFD966",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/344e4137c847.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "1,1,11,12,1",
+      "position": "서포터\n(실드)",
+      "engines": "저돌적인 송곳니[전엔]\n조명을 새기는 칼",
+      "set4": "이상한 나라의 눈토끼\n원시 펑크",
+      "set2": "쇼크스타 디스코",
+      "main4": "치명타 확률\n이상 마스터리",
+      "main5": "물리 피해\n공격력",
+      "main6": "충격력",
+      "subStats": "치확, 치피\n공격력%\n이상 마스터리",
+      "keyMindscape": "1, 4, 6",
+      "note": "전용 엔진이 없을 시 \"충격력\" 주옵 엔진 사용"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "방어"
+    },
+    {
+     "name": "제인",
+     "color": "#FFD966",
+     "faction": "형사특수팀",
+     "image": "images/portraits/ed0a0a89a7ca.webp",
+     "factionImage": "images/factions/d10dfa94482c.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "11,11,7,9+,11",
+      "position": "온필드 메인\n이상 딜러",
+      "engines": "예리한 집게칼[전엔]\n완벽하게 단조된 별[앨리스]\n쌍둥이의 눈물\n감전 립글로스",
+      "set4": "송곳니 메탈",
+      "set2": "블루스/카재/깃털\n파에톤의 노래",
+      "main4": "이상 마스터리",
+      "main5": "물리 피해(비전엔)\n공격력\n관통률",
+      "main6": "이상 장악력\n공격력\n(w/앨리스-유즈하)",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "2024-02-06 00:00:00",
+      "statTarget": "공 2400\n공 2900\n(5번 주옵 공퍼)\n이상마 420",
+      "note": "이상마 375 이상 시 강타 치확 100%\n이상마 420 이상 시 공증 버프 최대\n공격력 주옵 엔진 착용 시\n마을 스탯 375 이상을 목표로"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "물리 이상 섭딜\n(w/앨리스)"
+     },
+     "element": "물리",
+     "role": "이상"
+    },
+    {
+     "name": "네코마타",
+     "color": "#FFD966",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/e330e10c0460.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,12,7,12,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "스틸 쿠션[전엔]\n구름을 헤친 빛[엽빛나]\n열망의 악센트\n별빛 엔진",
+      "set4": "딱따구리 일렉트로",
+      "set2": "나뭇가지 검의 노래\n복어 일렉트로",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 4, 6",
+      "statTarget": "공 2800\n공 3300\n(5번 주옵 공퍼)",
+      "crit": "95 / 120\n(3돌 이하)\n86 / 140\n(4돌 이상)",
+      "note": "4돌파에 추가 치확 14% 있음"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "강공"
+    },
+    {
+     "name": "반인호",
+     "color": "#FFD966",
+     "faction": "운규산",
+     "image": "images/portraits/00434a7390a1.webp",
+     "factionImage": "images/factions/e518851b826f.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "1,1,9,9,7",
+      "position": "서포터\n(명파)",
+      "engines": "진괘를 담은 함[전엔]\n저돌적인 송곳니[카이사르]",
+      "set4": "이상한 나라의 눈토끼\n고요 속의 별",
+      "set2": "스윙 재즈/달빛 기사\n호르몬/고요별",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복",
+      "subStats": "공격력%\n공격력",
+      "keyMindscape": "2025-02-06 00:00:00",
+      "statTarget": "공 3000",
+      "note": "방어 엔진 대신 에너지 회복 주옵 엔진을 사용해도 좋음"
+     },
+     "element": "물리",
+     "role": "방어"
+    },
+    {
+     "name": "펄크라",
+     "color": "#FFD966",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/068e493a7b11.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "1,1,9,11,11",
+      "position": "서포터\n(강공, 명파)",
+      "engines": "커터칼[전엔]\n헬파이어 기어[콜레다]\n스팀오븐",
+      "set4": "산림의 왕",
+      "set2": "쇼크스타 디스크\n스윙 재즈/달빛 기사",
+      "main4": "치명타 확률",
+      "main5": "물리 피해\n공격력",
+      "main6": "충격력\n에너지 회복",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "6",
+      "crit": "치확 50",
+      "note": "6돌파 미만은 여진 파티 외 사용 불가능"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "격파"
+    },
+    {
+     "name": "코린",
+     "color": "#FFD966",
+     "faction": "빅토리아 하우스키핑",
+     "image": "images/portraits/c9ee63ce1f7e.webp",
+     "factionImage": "images/factions/70ec2e550e7c.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "9,7,7,11,11",
+      "position": "그로기 메인\n치명타 딜러",
+      "engines": "스틸 쿠션[네코마타]\n심금을 울리는 야상곡[이블린]\n하우스키퍼[전엔]\n별빛 엔진",
+      "set4": "호르몬 펑크\n복어 일렉트로\n(w/ 다이아린)",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로\n복어 일렉트로",
+      "main4": "치명타 확률\n치명타 피해",
+      "main5": "공격력\n물리 피해\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "2025-02-06 00:00:00",
+      "statTarget": "공 2800\n공 3200\n(5번 주옵 공퍼)",
+      "crit": "70 / 130\n85 / 130\n(스틸 쿠션)",
+      "note": "가장 이론적인 성능이 좋은 건\n스틸 쿠션\n하지만 후면 공격이 어렵다면\n야상곡 사용을 추천함"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "강공"
+    },
+    {
+     "name": "빌리",
+     "color": "#FFD966",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/65f519979c9d.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,9,7,11,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "유황석[11호]\n구름을 헤친 빛[엽빛나]\n별빛 엔진 레플리카[전엔]\n별빛 엔진",
+      "set4": "딱따구리 일렉트로\n복어 일렉트로\n(w/ 다이아린)",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로\n복어 일렉트로",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "2025-02-06 00:00:00",
+      "statTarget": "공 2800\n공 3200\n(5번 주옵 공퍼)",
+      "crit": "68 / 130\n68 / 150\n(야상곡)",
+      "note": "4돌파의 강특 치확 최대 32%를 고려함"
+     },
+     "element": "물리",
+     "role": "강공"
+    },
+    {
+     "name": "파이퍼",
+     "color": "#FFD966",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/60e7573c171f.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9,7,7,11,9",
+      "position": "온필드 시너지\n이상 딜러",
+      "engines": "완벽하게 단조된 별[앨리스]\n뛰뛰빵빵[전엔]\n쌍둥이의 눈물",
+      "set4": "송곳니 메탈\n자유의 블루스",
+      "set2": "블루스/카재/깃털\n파에톤의 노래",
+      "main4": "이상 마스터리",
+      "main5": "물리 피해\n공격력\n관통률",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 4, 6",
+      "statTarget": "공 2400\n공 2800\n(5번 주옵 공퍼)\n이상마 320",
+      "note": "메인 딜러 세팅 > 송곳니 4셋\n서브 혼돈 딜러 세팅 > 블루스 4셋"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "서브 이상 딜러"
+     },
+     "element": "물리",
+     "role": "이상"
+    },
+    {
+     "name": "선브링어",
+     "color": "#E06666",
+     "faction": "로스캘리퍼",
+     "image": "images/portraits/d2e73bb447e2.webp",
+     "factionImage": "images/factions/d4cea2217e09.webp",
+     "values": {
+      "role": "단조",
+      "skillLevels": "12,7,11,12,12",
+      "position": "온필드 시너지\n치명타 딜러",
+      "engines": "몽환의 흑염[전엔]\n진혈의 비갑[패스 효율↓]\n촛불 트릭[이벤트 효율↓]",
+      "set4": "별의 비석\n가시 돋친 장미",
+      "set2": "딱따구리 일렉트로\n가시 돋친 장미\n불지옥 메탈\n복어 일렉트로",
+      "main4": "치명타 확률",
+      "main5": "불 피해\n관통률\n방어력",
+      "main6": "방어력",
+      "subStats": "치확, 방어력%\n치피(후순위)",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "방어력 2500\n(전용 엔진)\n방어력 1950\n(패스 엔진)",
+      "crit": "128(전엔)",
+      "note": "만 치확은 전엔 기준 128%\n리나와 조합할 시 4장미 2복어가 베스트"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "단조"
+    },
+    {
+     "name": "피닉스",
+     "color": "#E06666",
+     "faction": "검은가지",
+     "image": "images/portraits/d415edaac317.webp",
+     "factionImage": "images/factions/0dd1786c6f25.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "12,7,9,11,12",
+      "position": "온필드 메인\n이상 치명타 딜러",
+      "engines": "열반의 첫 깃[전엔]\n껍데기 속 영혼[아리아]\n감입 컴파일러[그레이스]\n감전 립글로스",
+      "set4": "자유의 블루스",
+      "set2": "파에톤의 노래",
+      "main4": "이상 마스터리",
+      "main5": "불 피해\n관통률\n공격력",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "2025-01-02 00:00:00",
+      "statTarget": "공 2400\n이상마 350",
+      "note": "전엔 사용시 확정 치명타 발생\n치명타 피해는 고정값"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "이상"
+    },
+    {
+     "name": "노르마",
+     "color": "#E06666",
+     "faction": "로스캘리퍼 외무전략국",
+     "image": "images/portraits/c9b201a6ba19.webp",
+     "factionImage": "images/factions/51d33b73346b.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "7,1,11,12,11",
+      "position": "서포터\n(강공, 명파, 단조)",
+      "engines": "수석 조수[전엔]\n화염의 월계관[라이터]\n헬파이어 기어[콜레다]\n스팀오븐",
+      "set4": "산림의 왕\n붉은 날개의 야상곡\n(w/ 단조)",
+      "set2": "스윙 재즈/달빛 기사\n딱따구리 일렉트로\n쇼크스타 디스코",
+      "main4": "치명타 확률",
+      "main5": "불 피해\n관통률\n공격력",
+      "main6": "에너지 회복\n충격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 2",
+      "crit": "치확 100",
+      "note": "대체 엔진 사용 시\n치확 80 이상 권장"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "격파"
+    },
+    {
+     "name": "귤복복",
+     "color": "#E06666",
+     "faction": "운규산",
+     "image": "images/portraits/9163e1e2a52b.webp",
+     "factionImage": "images/factions/e518851b826f.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "9,7,11,11,11",
+      "position": "서포터\n(강공, 명파)",
+      "engines": "복을 뽐는 맹호[전엔]\n화염의 월계관[라이터]\n헬파이어 기어[콜레다]\n귀중한 화석 코어",
+      "set4": "산림의 왕\n붉은 날개의 야상곡\n(w/ 단조)",
+      "set2": "호르몬/고요별\n쇼크스타 디스코\n스윙 재즈/달빛 기사",
+      "main4": "공격력\n치명타 확률",
+      "main5": "공격력",
+      "main6": "충격력\n공격력\n에너지 회복",
+      "subStats": "공격력%\n치확, 치피",
+      "keyMindscape": "1, 6",
+      "statTarget": "공 3400",
+      "crit": "치확 50\n(1돌 이상은\n치확 38)",
+      "note": "최소 공격력 3000이상으로\n456 주옵 중 2개 이상 공격력 추천"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "격파"
+    },
+    {
+     "name": "반악",
+     "color": "#E06666",
+     "faction": "검은가지",
+     "image": "images/portraits/f3cf94bcf833.webp",
+     "factionImage": "images/factions/0dd1786c6f25.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "11,9+,7,12,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "성난 눈의 금강[전엔]\n청명의 보금자리[의현]\n어스름한 밤의 화염[마나토]\n푸른 물결의 솥",
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "불 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력%\n공격력%(후순위)",
+      "keyMindscape": "2025-01-02 00:00:00",
+      "statTarget": "체력 18000",
+      "crit": "68 / 130",
+      "note": "추가 치확 계산법\n전엔 20% + 운규 12% = 32%"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "명파"
+    },
+    {
+     "name": "오피",
+     "color": "#E06666",
+     "faction": "오볼로스 소대",
+     "image": "images/portraits/49a21a22a547.webp",
+     "factionImage": "images/factions/7d7cd5614729.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "1,1,7,12,11",
+      "position": "오프필드 서브\n치명타 딜러",
+      "engines": "소란한 총성과 화염[전엔]\n심금을 울리는 야상곡[이블린]\n도금된 화신풍\n열망의 악센트",
+      "set4": "그림자처럼 함께",
+      "set2": "스윙 재즈/달빛 기사",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "공격력",
+      "main6": "에너지 회복\n공격력",
+      "subStats": "치확,치피\n공격력%",
+      "keyMindscape": "1, 6",
+      "statTarget": "공 2800",
+      "crit": "43 / 130\n63 / 130\n(비전엔)",
+      "note": "에너지 회복 3.7 이상\n(전엔 보유)\n미보유시 2.8\n전엔 전투 치확 20%"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "강공"
+    },
+    {
+     "name": "이블린",
+     "color": "#E06666",
+     "faction": "스타즈 오브 리라",
+     "image": "images/portraits/b2d99459f908.webp",
+     "factionImage": "images/factions/a24a0d686f57.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,7,7,11,12",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "심금을 울리는 야상곡[전엔]\n순결한 희생[0호 엔비]\n열망의 악센트\n별빛 엔진",
+      "set4": "호르몬 펑크\n고요 속의 별\n복어 일렉트로",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로\n복어 일렉트로",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "관통률\n공격력\n불 피해",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 2900\n공 3400\n(5번 주옵 공퍼)",
+      "crit": "75 / 140",
+      "note": "이라아 조합 > 호르몬 4셋\n아스트라 달빛 4셋 착용 > 고요별 4셋\n다이아린과 조합 > 복어 4셋"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "강공"
+    },
+    {
+     "name": "라이터",
+     "color": "#E06666",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/6f0ada64b2d7.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "11,7,11,11,11",
+      "position": "서포터\n(불, 얼음 강공)",
+      "engines": "화염의 월계관[전엔]\n맑은 옥주전자[청의]\n헬파이어 기어[콜레다]\n스팀오븐",
+      "set4": "산림의 왕\n원시 펑크",
+      "set2": "쇼크스타 디스코",
+      "main4": "치명타 확률",
+      "main5": "관통률\n공격력",
+      "main6": "충격력",
+      "subStats": "공격력%\n치확, 치피",
+      "keyMindscape": "2025-02-06 00:00:00",
+      "crit": "치확 50"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "격파"
+    },
+    {
+     "name": "버니스",
+     "color": "#E06666",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/a24eaffff66a.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9,1,9,12,11",
+      "position": "서브 이상 딜러",
+      "engines": "타오르는 셰이커[전엔]\n뛰뛰빵빵[파이퍼]\n쌍둥이의 눈물",
+      "set4": "카오스 재즈\n자유의 블루스",
+      "set2": "스윙 재즈/달빛 기사",
+      "main4": "이상 마스터리",
+      "main5": "불 피해(비전엔)\n공격력\n관통률",
+      "main6": "에너지 회복",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 2900\n공 3400\n(5번 주옵 공퍼)\n이상마 320",
+      "note": "마을 스탯 기준\n에너지 자동 회복 2.8 달성 시\n잠재력 각성 최대 버프 획득"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "메인 이상 딜러\n(w/벨리나)"
+     },
+     "element": "불",
+     "role": "이상"
+    },
+    {
+     "name": "11호",
+     "color": "#E06666",
+     "faction": "오볼로스 소대",
+     "image": "images/portraits/26428b28b6d9.webp",
+     "factionImage": "images/factions/7d7cd5614729.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,9+,7,11,12",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "유황석[전엔]\n심금을 울리는 야상곡[이블린]\n기계 심장에 내린 씨앗[시드]\n별빛 엔진",
+      "set4": "딱따구리 일렉트로\n여명의 꽃\n불지옥 메탈",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로\n복어 일렉트로",
+      "main4": "치명타 확률\n치명타 피해",
+      "main5": "관통률\n공격력",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 6",
+      "statTarget": "공 2900\n(치확 엔진)\n공 3400~3800\n(유황석+불지옥)",
+      "crit": "85 / 130\n(시드 엔진)\n95 / 110\n72 / 110",
+      "note": "전투 치확을 최대한 100에 가깝게 세팅하는 것이 이상적임\n야상곡 사용 -> 치확 95 이상 세팅\n유황석 사용 -> 치확 70 이상 세팅"
+     },
+     "element": "불",
+     "role": "강공"
+    },
+    {
+     "name": "콜레다",
+     "color": "#E06666",
+     "faction": "벨로보그 중공업",
+     "image": "images/portraits/ca4365947976.webp",
+     "factionImage": "images/factions/ebf82aeb94fd.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "9,7,11,11,11",
+      "position": "서포터\n(강공, 명파, 단조)",
+      "engines": "헬파이어 기어[전엔]\n스팀오븐",
+      "set4": "산림의 왕\n붉은 날개의 야상곡\n(w/ 단조)",
+      "set2": "쇼크스타 디스코\n스윙 재즈/달빛 기사",
+      "main4": "치명타 확률",
+      "main5": "불 피해\n공격력",
+      "main6": "충격력\n에너지 회복",
+      "subStats": "공격력%\n치확, 치피",
+      "keyMindscape": "1, 2, 6",
+      "crit": "치확 50"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "격파"
+    },
+    {
+     "name": "마나토",
+     "color": "#E06666",
+     "faction": "괴담방",
+     "image": "images/portraits/431dcfe7a654.webp",
+     "factionImage": "images/factions/809c542bd981.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "11,1,12,9+,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "어스름한 밤의 화염[전엔]\n청명의 보금자리[의현]\n일렉트로 워크",
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로",
+      "main4": "치명타 확률\n치명타 피해",
+      "main5": "불 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력%\n공격력%(후순위)",
+      "keyMindscape": "2025-02-06 00:00:00",
+      "statTarget": "체력 18000",
+      "crit": "53 / 130",
+      "note": "추가 치확 계산법\n패시브 10% +\n엔진 24%(마나토 전엔풀재 기준) +\n운규 12% = 46% 획득"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "명파"
+    },
+    {
+     "name": "루시",
+     "color": "#E06666",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/d44a42caba7f.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "1,1,7,9,9",
+      "position": "서포터\n(강공, 이상, 명파)",
+      "engines": "호전적인 꽝꽝이[전엔]\n내 맘대로 게임 볼",
+      "set4": "달빛 기사의 칭송\n고요 속의 별",
+      "set2": "스윙 재즈\n달빛 기사의 칭송",
+      "main4": "공격력\n이상 마스터리\n치명타 확률",
+      "main5": "공격력",
+      "main6": "에너지 회복",
+      "subStats": "공격력%\n공격력",
+      "keyMindscape": "2025-02-06 00:00:00",
+      "statTarget": "공 2500",
+      "note": "특수 11레벨의 경우 공 2367\n특수 13레벨의 경우 공 2171"
+     },
+     "element": "불",
+     "role": "지원"
+    },
+    {
+     "name": "벤",
+     "color": "#E06666",
+     "faction": "벨로보그 중공업",
+     "image": "images/portraits/512f9a219e79.webp",
+     "factionImage": "images/factions/ebf82aeb94fd.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "7,1,9,12,11+",
+      "position": "서포터\n(실드/강공, 명파)",
+      "engines": "진괘를 담은 함[반인호]\n(딜세팅 용)\n저돌적인 송곳니[카이사르]",
+      "set4": "이상한 나라의 눈토끼\n불지옥 메탈\n복어 일렉트로\n가시 돋친 장미",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래",
+      "main4": "치명타 확률\n치명타 피해",
+      "main5": "불 피해\n관통률\n공격력\n방어력",
+      "main6": "에너지 회복\n공격력\n방어력",
+      "subStats": "치확,치피\n공격력%\n방어력%",
+      "keyMindscape": "6",
+      "statTarget": "공 3200\n(딜 세팅 시)",
+      "note": "전용 엔진 및\n올 방어력 세팅은 비추천"
+     },
+     "extra": {
+      "altPosition": "온필드 치명타 딜러\n(w/오피)"
+     },
+     "element": "불",
+     "role": "방어"
+    },
+    {
+     "name": "시그리드",
+     "color": "#9FC5E8",
+     "faction": "로스캘리퍼 공역순찰국",
+     "image": "images/portraits/8583a066909e.webp",
+     "factionImage": "images/factions/b14549fad60c.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,7,7,12,11+",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "기사 예찬[전엔]\n순결한 희생[0호 엔비]\n유황석[11호]\n별빛 엔진",
+      "set4": "여명의 꽃\n호르몬 펑크",
+      "set2": "복어 일렉트로\n나뭇가지 검의 노래\n호르몬/고요별",
+      "main4": "치명타 피해\n공격력",
+      "main5": "관통률\n공격력",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "2026-02-06 00:00:00",
+      "statTarget": "공 3000\n(4번 주옵 치피)\n공 3500\n(4번 주옵 공퍼)",
+      "crit": "33 / 200\n(4번 주옵 치피)\n33 / 150\n(4번 주옵 공퍼)",
+      "note": "전엔 기준\n4번 치명타 피해/공격력 비슷한 효율"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "강공"
+    },
+    {
+     "name": "프로미아",
+     "color": "#9FC5E8",
+     "faction": "검은 가지",
+     "image": "images/portraits/140a7ea338d2.webp",
+     "factionImage": "images/factions/0dd1786c6f25.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9+,7,7,12,11",
+      "position": "온필드 시너지\n이상 딜러",
+      "engines": "삭월에 끊어지는 서리[전엔]\n껍데기 속 영혼[아리아]\n감입 컴파일러[그레이스]\n감전 립글로스",
+      "set4": "수감자 수기",
+      "set2": "파에톤의 노래\n블루스/카재/깃털\n호르몬/고요별",
+      "main4": "이상 마스터리",
+      "main5": "얼음 피해\n공격력\n관통률",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "2026-01-06 00:00:00",
+      "statTarget": "공 2400\n공 2900\n(5번 주옵 공퍼)\n이상마 320",
+      "note": "패시브 난개 피해 방어력 무시 40%\n따라서 관통률 효율은 약간 떨어짐\n다만 부옵이 더 좋다면 사용해도 무방"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "이상"
+    },
+    {
+     "name": "자오",
+     "color": "#9FC5E8",
+     "faction": "검은 가지",
+     "image": "images/portraits/3e1c22afe3f8.webp",
+     "factionImage": "images/factions/0dd1786c6f25.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "7,1,7,11,9",
+      "position": "서포터\n(강공, 이상)",
+      "engines": "당도 50% 눈토끼[전엔]\n오리지널 변신 아이템",
+      "set4": "이상한 나라의 눈토끼\n고요 속의 별",
+      "set2": "운규 이야기\n(눈토끼 4셋 착용 시)\n스윙 재즈/달빛 기사",
+      "main4": "체력",
+      "main5": "체력",
+      "main6": "에너지 회복\n체력",
+      "subStats": "체력%\n체력",
+      "keyMindscape": "2025-01-02 00:00:00",
+      "statTarget": "체력 27000",
+      "note": "체력 27000 달성 시 최대 버프\n대체 엔진 사용 시 체력 26000 이상\n채우고 6번 에회 사용 추천"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "방어"
+    },
+    {
+     "name": "이드하리",
+     "color": "#9FC5E8",
+     "faction": "괴담방",
+     "image": "images/portraits/177cf65bfcf9.webp",
+     "factionImage": "images/factions/809c542bd981.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "11+,1,7,12,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "크라켄의 요람[전엔]\n청명의 보금자리[의현]\n어스름한 밤의 화염[마나토]",
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "얼음 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력%\n공격력%(후순위)",
+      "keyMindscape": "2025-01-06 00:00:00",
+      "statTarget": "체력 18000",
+      "crit": "68 / 130",
+      "note": "추가 치확 계산법\n전엔 20% + 운규 12% = 32%"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "명파"
+    },
+    {
+     "name": "휴고",
+     "color": "#9FC5E8",
+     "faction": "모킹 버드",
+     "image": "images/portraits/d7751b379009.webp",
+     "factionImage": "images/factions/06ef4a1b5242.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "7,1,7,12,12",
+      "position": "그로기 메인\n치명타 딜러",
+      "engines": "천변하는 태양의 몰락[전엔]\n심금을 울리는 야상곡[이블린]\n스틸 쿠션[네코마타]\n캐논 로터",
+      "set4": "호르몬 펑크\n복어 일렉트로\n(w/ 다이아린)",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "얼음 피해\n공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "2025-02-06 00:00:00",
+      "statTarget": "공 2900\n공 3400\n(5번 주옵 공퍼)",
+      "crit": "88 / 120\n76 / 140\n(1돌)",
+      "note": "다단 히트가 아니기 때문에\n전투 치확 100% 달성에 초점"
+     },
+     "element": "얼음",
+     "role": "강공"
+    },
+    {
+     "name": "미야비",
+     "color": "#9FC5E8",
+     "faction": "대공동 6과",
+     "image": "images/portraits/6e52ef02318b.webp",
+     "factionImage": "images/factions/8a3d5cf90168.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "12,9,7,12,12",
+      "position": "온필드 메인\n치명타 딜러\n+ 메인 이상 딜러\n(혼돈)",
+      "engines": "싸락눈 내린 별각[전엔]\n감입 컴파일러[그레이스]\n쌍둥이의 눈물",
+      "set4": "나뭇가지 검의 노래",
+      "set2": "복어 일렉트로\n고요 속의 별\n딱따구리 일렉트로\n파에톤의 노래",
+      "main4": "치명타 확률\n공격력",
+      "main5": "얼음 피해(비전엔)\n관통률\n공격력",
+      "main6": "이상 장악력\n공격력",
+      "subStats": "치확, 치피\n공격력%\n이상 마스터리\n(유즈하 조합)",
+      "keyMindscape": "2024-02-06 00:00:00",
+      "statTarget": "공 2900\n(456 치관공)\n공 3400\n(456 공관공)",
+      "crit": "87 / 120\n(명전, 치관공)\n68 / 120\n(2돌, 공관공)",
+      "note": "추가 치확 계산법\n검노 치확 12%, 2돌 치확 15%\n명전 기준 마을 치확 80 이상 권장\n부옵이 좋으면 4번 치피 껴도 무방"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "이상"
+    },
+    {
+     "name": "엘렌",
+     "color": "#9FC5E8",
+     "faction": "빅토리아 하우스키핑",
+     "image": "images/portraits/9d0f1558ed90.webp",
+     "factionImage": "images/factions/70ec2e550e7c.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,9+,7,11,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "심해 방문객[전엔]\n천변하는 태양의 몰락[휴고]\n유황석[11호]\n별빛 엔진",
+      "set4": "딱따구리 일렉트로\n여명의 꽃\n복어 일렉트로\n(w/ 다이아린)",
+      "set2": "복어 일렉트로\n딱따구리 일렉트로\n호르몬/고요별",
+      "main4": "치명타 확률\n공격력",
+      "main5": "관통률\n공격력\n얼음 피해",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 3200\n(전엔)\n공 2800\n(휴고 엔진)",
+      "crit": "80 / 100\n(전엔)\n98 / 100\n(휴고 엔진)",
+      "note": "추가 치확 전엔 20%, 1돌 12%\n부옵이 좋으면 4번 치피 껴도 무방\n1돌 이상은 치확 72% 정도를 추천"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "강공"
+    },
+    {
+     "name": "리카온",
+     "color": "#9FC5E8",
+     "faction": "빅토리아 하우스키핑",
+     "image": "images/portraits/cdf51849eb43.webp",
+     "factionImage": "images/factions/70ec2e550e7c.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "11,7,11,11,11",
+      "position": "서포터\n(모든 파티)",
+      "engines": "구속된 자[전엔]\n화염의 월계관[라이터]\n스팀오븐",
+      "set4": "산림의 왕\n고요의 별\n붉은 날개의 야상곡\n(w/ 단조)",
+      "set2": "스윙 재즈/달빛 기사\n쇼크스타 디스코",
+      "main4": "치명타 확률\n이상 마스터리",
+      "main5": "얼음 피해\n공격력",
+      "main6": "충격력\n이상 장악력",
+      "subStats": "공격력%\n치확, 치피\n이상 마스터리",
+      "keyMindscape": "1, 6",
+      "crit": "치확 50\n(산왕 착용 시)",
+      "note": "일반적인 격파 세팅 > 산왕 4셋\n이상 파티 세팅 > 고요별 4셋"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "격파"
+    },
+    {
+     "name": "소우카쿠",
+     "color": "#9FC5E8",
+     "faction": "대공동 6과",
+     "image": "images/portraits/3fc40d269fd7.webp",
+     "factionImage": "images/factions/8a3d5cf90168.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "7,7,7,9,9",
+      "position": "서포터\n(강공)",
+      "engines": "호전적인 꽝꽝이[루시]\n내 맘대로 게임 볼\n흐느끼는 요람[리나]\n(딜세팅 용)",
+      "set4": "자유의 블루스\n달빛 기사의 칭송",
+      "set2": "스윙 재즈/달빛 기사\n파에톤의 노래",
+      "main4": "공격력\n이상 마스터리",
+      "main5": "공격력",
+      "main6": "이상 장악력\n에너지 회복",
+      "subStats": "공격력%\n이상 마스터리",
+      "keyMindscape": "1, 4, 6",
+      "statTarget": "공 2500",
+      "note": "미야비 파츠 세팅 > 블루스 4셋\n그 외 지원 세팅 > 달빛 4셋\n핵심 패시브 버프 상한 공 2500"
+     },
+     "extra": {
+      "altPosition": "서브 이상 딜러\n(w/미야비)"
+     },
+     "element": "얼음",
+     "role": "지원"
+    },
+    {
+     "name": "로빈",
+     "color": "#D5A6BD",
+     "faction": "미지의 영역",
+     "image": "images/portraits/c23a25852c69.webp",
+     "factionImage": "images/factions/367e279ee168.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "1,1,7,12,7",
+      "position": "서포터\n(단조, 격파)",
+      "engines": "은하의 은율[전엔]\n오리지널 변신 아이템[상점]",
+      "set4": "이상한 나라의 눈토끼",
+      "set2": "운규 이야기",
+      "main4": "체력",
+      "main5": "체력",
+      "main6": "충격력\n체력",
+      "subStats": "체력%\n체력",
+      "keyMindscape": "2026-01-02 00:00:00",
+      "statTarget": "체력 26000",
+      "note": "버프 지속 시간 매우 긺(에충 필요 X)\n충격력은 효율이 높진 않으나\n고점용으로 고려됨"
+     },
+     "styles": {
+      "engines": {
+       "bold": true,
+       "color": "#0000FF"
+      },
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "방어"
+    },
+    {
+     "name": "피로이스",
+     "color": "#D5A6BD",
+     "faction": "파에톤",
+     "image": "images/portraits/43a892adbcd7.webp",
+     "factionImage": "images/factions/b20d0aed3cba.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,7,9,11,12",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "태양의 유체[전엔]\n열망의 악센트",
+      "set4": "새벽녘 여행기\n복어 일렉트로",
+      "set2": "복어 일렉트로\n나뭇가지 검의 노래\n딱따구리 일렉트로\n아리아/카메",
+      "main4": "치명타 확률\n치명타 피해",
+      "main5": "관통률\n에테르 피해\n공격력",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "FREE",
+      "statTarget": "공 3300\n공 3800\n(5번 주옵 공퍼)",
+      "crit": "72 / 110\n(1돌파 이상)\n57 / 140\n(w/ 니콜 6돌)",
+      "note": "2복어, 5번 관통이 일반적인 고점\n그러나 니콜과 조합할 시\n2검노 + 5번 에피증/공퍼 사용 필요"
+     },
+     "styles": {
+      "engines": {
+       "bold": true,
+       "color": "#0000FF"
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "강공"
+    },
+    {
+     "name": "남궁우",
+     "color": "#D5A6BD",
+     "faction": "AOD",
+     "image": "images/portraits/5593ffb8ff6e.webp",
+     "factionImage": "images/factions/dc73e80c6ba4.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "12,7,11,11,11",
+      "position": "서포터\n(이상)",
+      "engines": "네온사인 망상[전엔]\n헬파이어 기어[콜레다]\n들끓는 가마솥\n스팀오븐",
+      "set4": "파에톤의 노래\n자유의 블루스\n고요 속의 별",
+      "set2": "블루스/카재/깃털\n산림의 왕\n복어 일렉트로",
+      "main4": "이상 마스터리",
+      "main5": "에테르 피해\n공격력",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 2200\n공 2600\n(5번 주옵 공퍼)\n이상마 320",
+      "note": "대체 엔진 착용 시 딜 능력 차이가\n매우 크다는 점 유의"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "난류 이상 딜러\n(w/벨리나)"
+     },
+     "element": "에테르",
+     "role": "격파"
+    },
+    {
+     "name": "아리아",
+     "color": "#D5A6BD",
+     "faction": "AOD",
+     "image": "images/portraits/f6a39c1ba4af.webp",
+     "factionImage": "images/factions/dc73e80c6ba4.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "12,7,7,9+,11",
+      "position": "그로기 메인\n이상 딜러",
+      "engines": "껍데기 속 영혼[전엔]\n별빛 꿈을 누비는 새[비비안]\n감전 립글로스\n쌍둥이의 눈물",
+      "set4": "파에톤의 노래\n빛의 아리아",
+      "set2": "블루스/카재/깃털\n(파에톤4 착용 시)\n파에톤의 노래\n(아리아4 착용 시)",
+      "main4": "이상 마스터리",
+      "main5": "에테르 피해\n공격력\n관통률",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "2026-01-02 00:00:00",
+      "statTarget": "공 2400\n공 2900\n(5번 주옵 공퍼)\n이상마 320",
+      "note": "고점은 4파에톤이지만\n남궁우와 편성 시 빛의 아리아\n4세트 효율이 크게 오름"
+     },
+     "extra": {
+      "altPosition": "온필드 이상 딜러\n(w/벨리나, 레미엘)"
+     },
+     "element": "에테르",
+     "role": "이상"
+    },
+    {
+     "name": "루시아",
+     "color": "#D5A6BD",
+     "faction": "괴담방",
+     "image": "images/portraits/ecb0a44104ae.webp",
+     "factionImage": "images/factions/809c542bd981.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "9,1,9,12,11",
+      "position": "서포터\n(명파)",
+      "engines": "꿈을 빚는 용광로의 노래[전엔]\n흐느끼는 요람[리나]\n호전적인 꽝꽝이[루시]\n내 맘대로 게임볼",
+      "set4": "달빛 기사의 칭송",
+      "set2": "운규 이야기/눈토끼\n스윙 재즈",
+      "main4": "체력",
+      "main5": "체력",
+      "main6": "체력\n에너지 회복\n충격력",
+      "subStats": "체력%\n체력",
+      "keyMindscape": "1, 2",
+      "statTarget": "체력 24000",
+      "note": "체력 24000 달성 시 최대 버프\n4,5,6 디스크 전부 체력써도\n에너지 사용에 큰 무리 없음"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "지원"
+    },
+    {
+     "name": "의현",
+     "color": "#D5A6BD",
+     "faction": "운규산",
+     "image": "images/portraits/7db42c36d754.webp",
+     "factionImage": "images/factions/e518851b826f.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "11,9+,7,12,12",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "청명의 보금자리[전엔]\n푸른 물결의 솥\n일렉트로 워크",
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로\n아리아/카메",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "에테르 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력%\n공격력%(후순위)",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "체력 18000",
+      "crit": "68 / 130\n58 / 150\n(1돌)",
+      "note": "추가 치확 계산법\n전엔 20%, 운규 12%\n1돌 10%"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "명파"
+    },
+    {
+     "name": "비비안",
+     "color": "#D5A6BD",
+     "faction": "모킹 버드",
+     "image": "images/portraits/e7de8abe1e27.webp",
+     "factionImage": "images/factions/06ef4a1b5242.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9+,1,9,11,11",
+      "position": "서브 이상 딜러",
+      "engines": "별빛 꿈을 누비는 새[전엔]\n쌍둥이의 눈물",
+      "set4": "파에톤의 노래",
+      "set2": "블루스/카재/깃털",
+      "main4": "이상 마스터리",
+      "main5": "에테르 피해\n공격력\n관통률",
+      "main6": "이상 장악력\n에너지 회복",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 2",
+      "statTarget": "공 2300\n이상마 430\n이상마 340\n(쌍둥이 엔진)",
+      "note": "특정 캐릭터와 사용 시\n스택 소모가 빠르다면 6번 디스크는\n에너지 회복도 고려 가능"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "이상"
+    },
+    {
+     "name": "아스트라",
+     "color": "#D5A6BD",
+     "faction": "스타즈 오브 리라",
+     "image": "images/portraits/0b6916f19897.webp",
+     "factionImage": "images/factions/a24a0d686f57.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "1,1,1,12,11",
+      "position": "서포터\n(강공, 이상, 명파)",
+      "engines": "우아한 베니티백[전엔]\n호전적인 꽝꽝이[루시]\n수줍은 악마[소우카쿠]",
+      "set4": "고요 속의 별\n달빛 기사의 칭송",
+      "set2": "스윙 재즈/달빛 기사\n호르몬/고요별",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복\n공격력",
+      "subStats": "공격력 %\n공격력",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 3429\n공 2963\n(2돌)",
+      "note": "주옵 공격력에 못 미쳐도\n3200 이상 + 에너지 회복 사용 추천"
+     },
+     "element": "에테르",
+     "role": "지원"
+    },
+    {
+     "name": "주연",
+     "color": "#D5A6BD",
+     "faction": "형사특수팀",
+     "image": "images/portraits/aa719ed4f863.webp",
+     "factionImage": "images/factions/0f637b601cfc.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,9+,7,11,11",
+      "position": "그로기 메인\n치명타 딜러",
+      "engines": "서프레서 VI형[전엔]\n유황석[11호]\n기계 심장에 내린 씨앗[시드]\n별빛 엔진",
+      "set4": "새벽녘 여행기\n카오스 메탈\n복어 일렉트로\n(w/ 다이아린)",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n호르몬/고요별",
+      "main4": "치명타 피해\n공격력 (전엔)",
+      "main5": "공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 6",
+      "statTarget": "공 2800\n(전엔)\n공 3400~3800\n(유황석)",
+      "crit": "40 / 220\n(전엔)\n55 / 140",
+      "note": "추가 치확 계산법\n특성 30%, 전엔 15%\n(+ 니콜 6돌 치확 15%까지)"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "온필드 치명타 딜러\n(1돌 이상)"
+     },
+     "element": "에테르",
+     "role": "강공"
+    },
+    {
+     "name": "니콜",
+     "color": "#D5A6BD",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/b435297d8c3d.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "7,1,9,11,11",
+      "position": "서포터\n(강공, 이상)",
+      "engines": "보물함[전엔]\n호전적인 꽝꽝이[루시]\n흐느끼는 요람[리나]",
+      "set4": "달빛 기사의 칭송\n자유의 블루스",
+      "set2": "스윙 재즈/달빛 기사\n파에톤의 노래",
+      "main4": "이상 마스터리\n공격력\n치명타 확률",
+      "main5": "에테르 피해\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 6",
+      "note": "6돌파 시 치확 15% 버프 제공"
+     },
+     "element": "에테르",
+     "role": "지원"
+    },
+    {
+     "name": "카프카",
+     "color": "#6FA8DC",
+     "faction": "미지의 영역",
+     "image": "images/portraits/84c7eb016d88.webp",
+     "factionImage": "images/factions/367e279ee168.webp",
+     "values": {
+      "role": "이상"
+     },
+     "element": "전기",
+     "role": "이상"
+    },
+    {
+     "name": "클라렛",
+     "color": "#6FA8DC",
+     "faction": "로스캘리퍼 플린트 공방",
+     "image": "images/portraits/28e8cf64eee3.webp",
+     "factionImage": "images/factions/bddc3ab3a379.webp",
+     "values": {
+      "role": "단조",
+      "skillLevels": "11,7,9,12,12",
+      "position": "온필드 시너지\n치명타 딜러",
+      "engines": "핏빛 갈망[전엔]\n진혈의 비갑\n묘운이 눈앞에",
+      "set4": "가시 돋친 장미",
+      "set2": "딱따구리 일렉트로\n복어 일렉트로",
+      "main4": "치명타 확률",
+      "main5": "관통률\n방어력",
+      "main6": "방어력",
+      "subStats": "치확, 치피\n방어력%\n관통 수치(후순위)",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "방 2350",
+      "crit": "128 / -",
+      "note": "만 치확은 129%지만,\n졸업 표준 세팅 기준으로는\n딱따 2세트를 사용해야지 달성 가능\n고점을 보고 싶다면 복어 2세트로"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "main5": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "단조"
+    },
+    {
+     "name": "시시아",
+     "color": "#6FA8DC",
+     "faction": "도시 관리부",
+     "image": "images/portraits/602215afaf91.webp",
+     "factionImage": "images/factions/1ef5e34c086e.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,1,7,11,11",
+      "position": "서브 치명타 딜러\n(w/시드)",
+      "engines": "추적하는 송곳니[전엔]\n소란한 총성과 화염[오피]\n굴착기-붉은 축[앤톤]\n열망의 악센트",
+      "set4": "여명의 꽃\n고요 속의 별",
+      "set2": "스윙 재즈/달빛 기사",
+      "main4": "치명타 확률\n공격력\n치명타 피해",
+      "main5": "전기 피해\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "치확, 치피\n공격력%\n관통 수치(후순위)",
+      "keyMindscape": "2026-01-02 00:00:00",
+      "statTarget": "공 2400\n공 2900\n(5번 주옵 공퍼)",
+      "crit": "57 / 100",
+      "note": "시시아 본인의 고점은 4여명\n굴착기 등 대체엔진 사용 시 최대\n치확 마을 기준 82%\n시드와 사용할 경우 특히 치확 최대로 맞추는 것에 집중"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "main5": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "메인 치명타 딜러\n(w/노르마, 다이아린)"
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "시드",
+     "color": "#6FA8DC",
+     "faction": "오볼로스 소대",
+     "image": "images/portraits/d9b3a1f99771.webp",
+     "factionImage": "images/factions/7d7cd5614729.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "12,7,7,11,12",
+      "position": "온필드 시너지\n치명타 딜러",
+      "engines": "기계 심장에 내린 씨앗[전엔]\n심금을 울리는 야상곡[이블린]\n유황석[11호]\n열망의 악센트",
+      "set4": "여명의 꽃\n고요 속의 별",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n호르몬/고요별",
+      "main4": "치명타 확률\n치명타 피해",
+      "main5": "공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 2900\n공 3400\n(5번 주옵 공퍼)",
+      "crit": "85 / 130",
+      "note": "추가 치확 전엔 15%\n전엔이 없다면 마을 치확을 100에 가깝게 맞출 것"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "트리거",
+     "color": "#6FA8DC",
+     "faction": "오볼로스 소대",
+     "image": "images/portraits/d92eacbf46a0.webp",
+     "factionImage": "images/factions/7d7cd5614729.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "11,1,11,9,11",
+      "position": "서포터\n(강공/전기 이상)",
+      "engines": "탐혼의 눈동자[전엔]\n화염의 월계관[라이터]\n구속된 자[리카온]\n스팀오븐",
+      "set4": "산림의 왕\n고요 속의 별\n붉은 날개의 야상곡\n(w/ 단조)",
+      "set2": "쇼크스타 디스코\n딱따구리 일렉트로\n스윙 재즈/달빛 기사",
+      "main4": "치명타 확률",
+      "main5": "전기 피해\n공격력",
+      "main6": "충격력\n이상 장악력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "2025-01-02 00:00:00",
+      "crit": "치확 90",
+      "note": "치명타 확률 채우기 위해서\n치확 강공 엔진 사용도 무방\n다만 대체 엔진 사용은 비추천"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "격파"
+    },
+    {
+     "name": "0호 엔비",
+     "color": "#6FA8DC",
+     "faction": "방위군 실버 소대",
+     "image": "images/portraits/49ebaa50f58a.webp",
+     "factionImage": "images/factions/43e9ab707c5a.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "9,11,7,12,12",
+      "position": "온필드 시너지\n치명타 딜러",
+      "engines": "순결한 희생[전엔]\n기계 심장에 내린 씨앗[시드]\n유황석[11호]\n열망의 악센트",
+      "set4": "그림자처럼 함께",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로\n호르몬/고요별",
+      "main4": "치명타 확률\n치명타 피해",
+      "main5": "전기 피해\n공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "2, 6",
+      "statTarget": "공 2900\n공 3400\n(5번 주옵 공퍼)",
+      "crit": "78 / 140\n66 / 170\n(2돌)",
+      "note": "추가 치확 계산법\n패시브 치확 10%, 그림자 치확 12%,\n2돌 치확 12%"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "하루마사",
+     "color": "#6FA8DC",
+     "faction": "대공동 6과",
+     "image": "images/portraits/59516dd19c4b.webp",
+     "factionImage": "images/factions/8a3d5cf90168.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "7,12,7,9+,12",
+      "position": "그로기 메인\n치명타 딜러",
+      "engines": "잔심의 청낭[전엔]\n유황석[11호]\n열망의 악센트\n별빛 엔진",
+      "set4": "그림자처럼 함께\n썬더 메탈\n복어 일렉트로\n(w/ 다이아린)",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n복어 일렉트로",
+      "main4": "치명타 피해\n공격력",
+      "main5": "공격력\n관통률\n전기 피해",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 6",
+      "statTarget": "공 2800\n(전엔)\n공 3300~3800\n(유황석)",
+      "crit": "75 / 120\n63 / 140\n55 / 200\n(전엔)",
+      "note": "추가 치확 계산법\n패시브 치확 25%, 전엔 치확 20%, 그림자 치확 12%"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "온필드 치명타 딜러\n(1돌 이상)"
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "야나기",
+     "color": "#6FA8DC",
+     "faction": "대공동 6과",
+     "image": "images/portraits/e89c463d1927.webp",
+     "factionImage": "images/factions/8a3d5cf90168.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9+,7,7,12,12",
+      "position": "온필드 메인\n이상 딜러",
+      "engines": "시류의 현자[전엔]\n감입 컴파일러[그레이스]\n쌍둥이의 눈물\n감전 립글로스",
+      "set4": "카오스 재즈\n썬더 메탈\n자유의 블루스\n(혼돈 발사대)",
+      "set2": "블루스/깃털\n복어 일렉트로",
+      "main4": "이상 마스터리",
+      "main5": "관통률\n전기 피해\n공격력",
+      "main6": "이상 장악력\n에너지 충전\n(w/미야비)",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "statTarget": "공 2800\n공 3300\n(5번 주옵 공퍼)\n이상마 380",
+      "note": "미야비와 같이 사용해서\n스택 채우기 역할만 해줄 시\n6번 에너지 회복도 고려 가능"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "extra": {
+      "altPosition": "혼돈 발사대\n(w/미야비)"
+     },
+     "element": "전기",
+     "role": "이상"
+    },
+    {
+     "name": "청의",
+     "color": "#6FA8DC",
+     "faction": "형사특수팀",
+     "image": "images/portraits/6307bf999ab3.webp",
+     "factionImage": "images/factions/0f637b601cfc.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "11,7,11,11,11",
+      "position": "서포터\n(강공)",
+      "engines": "맑은 옥주전자[전엔]\n구속된 자[리카온]\n스팀 오븐",
+      "set4": "산림의 왕",
+      "set2": "쇼크스타 디스코\n스윙 재즈/달빛 기사\n파에톤의 노래",
+      "main4": "치명타 확률",
+      "main5": "전기 피해\n공격력",
+      "main6": "충격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "1, 2, 6",
+      "crit": "치확 50",
+      "note": "파에톤 2세트는 썬더 메탈 4세트\n착용한 전기 딜러와 사용 시\n고려 가능"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "격파"
+    },
+    {
+     "name": "그레이스",
+     "color": "#6FA8DC",
+     "faction": "벨로보그 중공업",
+     "image": "images/portraits/51f246122f78.webp",
+     "factionImage": "images/factions/ebf82aeb94fd.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "7,7,9+,11,11",
+      "position": "온필드 메인\n이상 딜러",
+      "engines": "감입 컴파일러[전엔]\n시류의 현자[야나기]\n쌍둥이의 눈물",
+      "set4": "썬더 메탈\n자유의 블루스\n카오스 재즈",
+      "set2": "블루스/카재/깃털\n복어 일렉트로",
+      "main4": "이상 마스터리",
+      "main5": "관통률\n전기 피해",
+      "main6": "이상 장악력\n공격력",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "2, 6",
+      "statTarget": "공 2300\n이상마 320\n(2복어 착용)\n이상마 350",
+      "note": "하이퍼캐리 세팅 > 썬더 4셋\n서브딜 세팅 > 블루스 or 카재 4셋"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "이상"
+    },
+    {
+     "name": "리나",
+     "color": "#6FA8DC",
+     "faction": "빅토리아 하우스키핑",
+     "image": "images/portraits/6231619d3a26.webp",
+     "factionImage": "images/factions/70ec2e550e7c.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "1,1,1,9,9",
+      "position": "서포터\n(강공, 이상)",
+      "engines": "흐느끼는 요람[전엔]\n호전적인 꽝꽝이[루시]\n시간의 파편",
+      "set4": "달빛 기사의 칭송",
+      "set2": "복어 일렉트로",
+      "main4": "이상 마스터리\n공격력",
+      "main5": "관통률",
+      "main6": "에너지 회복",
+      "subStats": "이상 마스터리\n공격력%",
+      "keyMindscape": "1, 4, 6",
+      "note": "파티 관통버프 최대효율 72%\n→ 현재 마을에서 달성 가능한\n관통률 최대는 70.2%"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "지원"
+    },
+    {
+     "name": "세스",
+     "color": "#6FA8DC",
+     "faction": "형사특수팀",
+     "image": "images/portraits/412496c43b27.webp",
+     "factionImage": "images/factions/0f637b601cfc.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "7,1,9,9,1",
+      "position": "서포터\n(실드/이상)",
+      "engines": "평화 수호자-특화형[전엔]\n진괘를 담은 함[반인호]\n봄날의 포옹",
+      "set4": "이상한 나라의 눈토끼\n고요 속의 별",
+      "set2": "스윙 재즈/달빛 기사\n블루스/카재/깃털\n파에톤의 노래",
+      "main4": "이상 마스터리\n공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복\n이상 장악력",
+      "subStats": "공격력%\n이상 마스터리",
+      "keyMindscape": "1, 2, 6",
+      "note": "실드 제공 최대 수치 공격력 3750\n그러나 공격력보단 이상마/이상 장악 세팅이 실전에서 더 도움 됨"
+     },
+     "element": "전기",
+     "role": "방어"
+    },
+    {
+     "name": "엔비",
+     "color": "#6FA8DC",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/f95d87a2cfd0.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "9,7,9+,11,11",
+      "position": "서포터\n(강공, 명파)",
+      "engines": "헬파이어 기어[콜레다]\n데마라 배터리 II형[전엔]\n귀중한 화석 코어",
+      "set4": "산림의 왕",
+      "set2": "쇼크스타 디스코\n스윙 재즈/달빛 기사",
+      "main4": "치명타 확률",
+      "main5": "전기 피해\n공격력",
+      "main6": "충격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "2, 4",
+      "crit": "치확 50"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "격파"
+    },
+    {
+     "name": "앤톤",
+     "color": "#6FA8DC",
+     "faction": "벨로보그 중공업",
+     "image": "images/portraits/ebb7041837a2.webp",
+     "factionImage": "images/factions/ebf82aeb94fd.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,9,11,7,11",
+      "position": "온필드 메인\n치명타 딜러",
+      "engines": "기계 심장에 내린 씨앗[시드]\n유황석[11호]\n별빛 엔진",
+      "set4": "고요 속의 별\n복어 일렉트로\n(w/ 다이아린)",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래",
+      "main4": "치명타 피해\n치명타 확률",
+      "main5": "공격력\n전기 피해\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "keyMindscape": "4, 6",
+      "statTarget": "공 2800\n(치확 엔진)\n공 3200~3500",
+      "crit": "70 / 120\n85 / 130\n(치확 엔진)",
+      "note": "전엔 사용은 비추"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "강공"
+    }
+   ]
+  },
+  {
+   "id": "newbie",
+   "short": "유치원생",
+   "title": "젠레스 존 제로 유치원생 세팅 2.6V",
+   "notes": [
+    "1. 마을 스탯창 기준 (3돌파, 5돌파의 스킬 레벨 +2는 미포함)",
+    "2. S급 한정 캐릭터는 명함~명전 기준으로 작성",
+    "3. 스킬 빌드업 순서: 올스킬 7 (스킬 레벨 1 제외) → 중요한 스킬 9 → 중요한 스킬 12 or 11 → 올스킬작",
+    "4. 격파 캐릭터들은 대부분 디스크 4세트에 \"산림의 왕\" 착용 → 치확 50% 이상 달성을 최우선 목표로",
+    "5. 로프넷 레벨 50~55렙에게 추천, 56렙 이상부턴 졸업셋팅을 목표로!"
+   ],
+   "fields": [
+    {
+     "key": "role",
+     "label": "특성"
+    },
+    {
+     "key": "skillLevels",
+     "label": "스킬 레벨 (평,회,지,특,궁)"
+    },
+    {
+     "key": "engines",
+     "label": "W-엔진"
+    },
+    {
+     "key": "set4",
+     "label": "4세트"
+    },
+    {
+     "key": "set2",
+     "label": "2세트"
+    },
+    {
+     "key": "main4",
+     "label": "4번"
+    },
+    {
+     "key": "main5",
+     "label": "5번"
+    },
+    {
+     "key": "main6",
+     "label": "6번"
+    },
+    {
+     "key": "subStats",
+     "label": "유효 부옵션"
+    },
+    {
+     "key": "statTarget",
+     "label": "공격력/체력 등"
+    },
+    {
+     "key": "anomalyMastery",
+     "label": "이상 마스터리"
+    },
+    {
+     "key": "crit",
+     "label": "치명타"
+    },
+    {
+     "key": "note",
+     "label": "기타"
+    }
+   ],
+   "characters": [
+    {
+     "name": "피로이스",
+     "color": "#FFF2CC",
+     "faction": "파에톤",
+     "image": "images/portraits/43a892adbcd7.webp",
+     "factionImage": "images/factions/b20d0aed3cba.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,7,7,11,11",
+      "engines": "태양의 유체[전엔]",
+      "set4": "새벽녘 여행기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로",
+      "main4": "치명타 확률",
+      "main5": "에테르 피해\n관통률\n공격력",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 3100\n공 3500\n(5번 주옵 공퍼)",
+      "crit": "70 / 100\n(1돌파 이상)\n55 / 130\n(w/ 니콜 6돌)",
+      "note": "니콜과 조합할 시\n5번 관통률은 비추함"
+     },
+     "styles": {
+      "engines": {
+       "bold": true,
+       "color": "#0000FF"
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "강공"
+    },
+    {
+     "name": "엽빛나",
+     "color": "#FFF2CC",
+     "faction": "운규산",
+     "image": "images/portraits/5b8b997fff18.webp",
+     "factionImage": "images/factions/e518851b826f.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,7,7,11,11",
+      "engines": "구름을 헤친 빛[전엔]\n유황석[11호]\n별빛 엔진",
+      "set4": "물빛 노랫소리",
+      "set2": "나뭇가지 검의 노래\n고요 속의 별",
+      "main4": "치명타 피해",
+      "main5": "공격력\n물리 피해\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2700\n공 3100\n(5번 주옵 공퍼)",
+      "crit": "45 / 180\n(전엔)\n45 / 160\n(비전엔)",
+      "note": "마을 치확 50% 이상일 경우 만치확"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "강공"
+    },
+    {
+     "name": "의현",
+     "color": "#FFF2CC",
+     "faction": "운규산",
+     "image": "images/portraits/7db42c36d754.webp",
+     "factionImage": "images/factions/e518851b826f.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "9,7,7,11,11",
+      "engines": "청명의 보금자리[전엔]\n푸른 물결의 솥\n일렉트로 워크",
+      "set4": "운규 이야기",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n빛의 아리아",
+      "main4": "치명타 확률",
+      "main5": "에테르 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력%",
+      "statTarget": "체력 16000",
+      "crit": "63 / 120\n(전엔)\n73 / 110\n(비전엔)",
+      "note": "추가 치확 계산법\n전엔 20%, 운규 12%"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "명파"
+    },
+    {
+     "name": "수나",
+     "color": "#FFF2CC",
+     "faction": "AOD",
+     "image": "images/portraits/25ab1955c0b4.webp",
+     "factionImage": "images/factions/dc73e80c6ba4.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "1,1,7,7,7",
+      "engines": "사유로 빚은 노래[전엔]\n호전적인 꽝꽝이[루시]\n내 맘대로 게임 볼",
+      "set4": "달빛 기사의 칭송",
+      "set2": "스윙 재즈",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복",
+      "subStats": "공격력 %\n공격력",
+      "statTarget": "공 3300",
+      "note": "공 3500에 미치지 못하더라도\n6번 에회, 스윙 2셋 사용 추천"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "지원"
+    },
+    {
+     "name": "자오",
+     "color": "#FFF2CC",
+     "faction": "검은 가지",
+     "image": "images/portraits/3e1c22afe3f8.webp",
+     "factionImage": "images/factions/0dd1786c6f25.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "1,1,7,7,7",
+      "engines": "당도 50% 눈토끼[전엔]\n오리지널 변신 아이템",
+      "set4": "이상한 나라의 눈토끼",
+      "set2": "운규 이야기",
+      "main4": "체력",
+      "main5": "체력",
+      "main6": "체력\n에너지 회복",
+      "subStats": "체력%\n체력",
+      "statTarget": "체력 25000",
+      "note": "체력 27000 달성 시 최대 버프\n대체 엔진 사용 시 체력 25000 이상\n채우고 6번 에회 사용 추천"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "방어"
+    },
+    {
+     "name": "아스트라",
+     "color": "#FFF2CC",
+     "faction": "스타즈 오브 리라",
+     "image": "images/portraits/0b6916f19897.webp",
+     "factionImage": "images/factions/a24a0d686f57.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "1,1,1,11,9",
+      "engines": "우아한 베니티백[전엔]\n호전적인 꽝꽝이[루시]\n수줍은 악마[소우카쿠]",
+      "set4": "고요 속의 별\n달빛 기사의 칭송",
+      "set2": "달빛 기사의 칭송\n(고요4 착용 시)\n고요 속의 별\n(달빛4 착용 시)",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복\n공격력",
+      "subStats": "공격력 %\n공격력",
+      "statTarget": "공 3200",
+      "note": "공격력 3400 이상에 못 미쳐도\n6번 에너지 회복 사용 추천"
+     },
+     "element": "에테르",
+     "role": "지원"
+    },
+    {
+     "name": "앨리스",
+     "color": "#FFF2CC",
+     "faction": "괴담방",
+     "image": "images/portraits/d7767c212d1e.webp",
+     "factionImage": "images/factions/0852f98bd073.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "11,7,7,9,11",
+      "engines": "완벽하게 단조된 별[전엔]\n감입 컴파일러[그레이스]\n쌍둥이의 눈물",
+      "set4": "송곳니 메탈",
+      "set2": "파에톤의 노래",
+      "main4": "이상 마스터리",
+      "main5": "물리 피해(비전엔)\n공격력\n관통률",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2400\n공 2800\n(5번 주옵 공퍼)",
+      "anomalyMastery": "이상마 300",
+      "note": "정석 2세트는 파에톤의 노래지만\n유즈하와 사용 시 다른 디스크\n사용도 무방"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "이상"
+    },
+    {
+     "name": "0호 엔비",
+     "color": "#FFF2CC",
+     "faction": "방위군 실버 소대",
+     "image": "images/portraits/49ebaa50f58a.webp",
+     "factionImage": "images/factions/43e9ab707c5a.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "7,9,7,11,11",
+      "engines": "순결한 희생[전엔]\n유황석[11호]\n별빛 엔진",
+      "set4": "그림자처럼 함께",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n고요 속의 별",
+      "main4": "치명타 확률",
+      "main5": "전기 피해\n공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2600\n공 3000\n(5번 주옵 공퍼)",
+      "crit": "70 / 130\n(전엔)\n70 / 110\n(비전엔)",
+      "note": "추가 치확 계산법\n패시브 치확 10%, 그림자 치확 12%"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "제인",
+     "color": "#FFF2CC",
+     "faction": "형사특수팀",
+     "image": "images/portraits/ed0a0a89a7ca.webp",
+     "factionImage": "images/factions/d10dfa94482c.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "11,9,7,9,9",
+      "engines": "예리한 집게칼[전엔]\n쌍둥이의 눈물\n감전 립글로스",
+      "set4": "송곳니 메탈",
+      "set2": "자유의 블루스\n카오스 재즈",
+      "main4": "이상 마스터리",
+      "main5": "물리 피해(비전엔)\n공격력\n관통률",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2400 이상\n권장",
+      "anomalyMastery": "이상마 400\n(이상마 주옵 엔진)\n이상마 320\n(다른 주옵 엔진)",
+      "note": "이상마 375 이상 시 강타 치확 100%\n이상마 420 이상 시 공증 버프 최대"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "이상"
+    },
+    {
+     "name": "버니스",
+     "color": "#FFF2CC",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/a24eaffff66a.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9,1,7,11,9",
+      "engines": "타오르는 셰이커[전엔]\n뛰뛰빵빵[파이퍼]\n쌍둥이의 눈물",
+      "set4": "카오스 재즈",
+      "set2": "달빛 기사의 칭송",
+      "main4": "이상 마스터리",
+      "main5": "불 피해(비전엔)\n공격력\n관통률",
+      "main6": "에너지 회복\n이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2500 이상\n권장",
+      "anomalyMastery": "이상마 300",
+      "note": "마을 스탯 기준\n에너지 자동 회복 2.8 달성 시\n잠재력 각성 최대 버프 획득"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "이상"
+    },
+    {
+     "name": "청의",
+     "color": "#FFF2CC",
+     "faction": "형사특수팀",
+     "image": "images/portraits/6307bf999ab3.webp",
+     "factionImage": "images/factions/0f637b601cfc.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "11,7,9,9,9",
+      "engines": "맑은 옥주전자[전엔]\n구속된 자[리카온]\n스팀 오븐",
+      "set4": "산림의 왕",
+      "set2": "쇼크스타 디스코\n달빛 기사의 칭송",
+      "main4": "치명타 확률",
+      "main5": "전기 피해\n공격력\n관통률",
+      "main6": "충격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2000 이상\n권장",
+      "crit": "치확 50",
+      "note": "추능과 상관없이 의현과\n조합할 수 있음"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "격파"
+    },
+    {
+     "name": "미야비",
+     "color": "#FFF2CC",
+     "faction": "대공동 6과",
+     "image": "images/portraits/6e52ef02318b.webp",
+     "factionImage": "images/factions/8a3d5cf90168.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "11,7,7,9,11",
+      "engines": "싸락눈 내린 별각[전엔]\n감입 컴파일러[그레이스]\n뛰뛰빵빵[파이퍼]\n쌍둥이의 눈물",
+      "set4": "나뭇가지 검의 노래",
+      "set2": "딱따구리 일렉트로",
+      "main4": "치명타 확률",
+      "main5": "얼음 피해(비전엔)\n관통률\n공격력",
+      "main6": "이상 장악력",
+      "subStats": "치확, 치피\n공격력%\n이상 마스터리\n(유즈하 조합)",
+      "statTarget": "공 2300\n공 2700\n(5번 주옵 공퍼)",
+      "anomalyMastery": "이상마는\n자유롭게",
+      "crit": "80 / 120\n(전엔)\n68 / 100\n(비전엔)",
+      "note": "치확 68 이상 확보를 최우선으로\n이후 공격력, 치피 등에 고르게 투자"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "이상"
+    },
+    {
+     "name": "하루마사",
+     "color": "#FFF2CC",
+     "faction": "대공동 6과",
+     "image": "images/portraits/59516dd19c4b.webp",
+     "factionImage": "images/factions/8a3d5cf90168.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "7,11,7,9,11",
+      "engines": "잔심의 청낭[전엔]\n유황석[11호]\n별빛 엔진",
+      "set4": "그림자처럼 함께",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n고요 속의 별",
+      "main4": "치명타 피해\n공격력",
+      "main5": "공격력\n관통률\n전기 피해",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2600\n공 3000\n(5번 주옵 공퍼)",
+      "crit": "60 / 120\n(비전엔)\n43 / 180\n(전엔)",
+      "note": "추가 치확 계산법\n패시브 치확 25%, 전엔 치확 20%, 그림자 치확 12%"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "아리아",
+     "color": "#FFF2CC",
+     "faction": "AOD",
+     "image": "images/portraits/f6a39c1ba4af.webp",
+     "factionImage": "images/factions/dc73e80c6ba4.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "11,7,7,9,9",
+      "engines": "껍데기 속 영혼[전엔]\n감입 컴파일러[그레이스]\n쌍둥이의 눈물",
+      "set4": "빛의 아리아",
+      "set2": "파에톤의 노래",
+      "main4": "이상 마스터리",
+      "main5": "에테르 피해\n관통률\n공격력",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2200 이상\n권장",
+      "anomalyMastery": "이상마 300",
+      "note": "뉴비는 디스크 효율 신경쓰지 말고\n4아리아/2파에톤 세팅을 추천"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "이상"
+    },
+    {
+     "name": "유즈하",
+     "color": "#FFF2CC",
+     "faction": "괴담방",
+     "image": "images/portraits/50a49bea108c.webp",
+     "factionImage": "images/factions/0852f98bd073.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "11,1,7,11,11",
+      "engines": "너구리의 7단 변신[전엔]\n흐느끼는 요람[리나]\n호전적인 꽝꽝이[루시]",
+      "set4": "달빛 기사의 칭송",
+      "set2": "파에톤의 노래",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "이상 장악력",
+      "subStats": "공격력%\n이상 마스터리",
+      "statTarget": "공 3000",
+      "note": "고요별 4셋은 2지원 조합에서만"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "지원"
+    },
+    {
+     "name": "이드하리",
+     "color": "#FFF2CC",
+     "faction": "괴담방",
+     "image": "images/portraits/177cf65bfcf9.webp",
+     "factionImage": "images/factions/809c542bd981.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "9,1,7,11,11",
+      "engines": "크라켄의 요람[전엔]\n어스름한 밤의 화염[마나토]\n일렉트로 워크",
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로",
+      "main4": "치명타 확률",
+      "main5": "얼음 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력\n공격력% (후순위)",
+      "statTarget": "체력 16000",
+      "crit": "60 / 120\n(전엔, 마나토 엔진)\n78 / 100\n(일렉트로 워크)",
+      "note": "추가 치확 계산법\n전엔 20%, 운규 디스크 12%"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "명파"
+    },
+    {
+     "name": "시드",
+     "color": "#FFF2CC",
+     "faction": "오볼로스 소대",
+     "image": "images/portraits/d9b3a1f99771.webp",
+     "factionImage": "images/factions/7d7cd5614729.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,7,7,9,11",
+      "engines": "기계 심장에 내린 씨앗[전엔]\n유황석[11호]\n캐논 로터",
+      "set4": "여명의 꽃",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래",
+      "main4": "치명타 확률",
+      "main5": "공격력\n관통률",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2600\n공 3000\n(5번 주옵 공퍼)",
+      "crit": "80 / 120\n(전엔)\n90 / 100\n(비전엔)",
+      "note": "추가 치확 전엔 15%\n전엔이 없다면 마을 치확을 최대한\n많이 챙길 것"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "남궁우",
+     "color": "#FFF2CC",
+     "faction": "AOD",
+     "image": "images/portraits/5593ffb8ff6e.webp",
+     "factionImage": "images/factions/dc73e80c6ba4.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "11,7,9,9,9",
+      "engines": "네온사인 망상[전엔]\n들끓는 가마솥\n스팀오븐",
+      "set4": "파에톤의 노래\n(AOD 파티 기준)\n자유의 블루스",
+      "set2": "자유의 블루스\n(파에톤4 착용 시)\n파에톤의 노래\n(블루스4 착용 시)",
+      "main4": "이상 마스터리",
+      "main5": "에테르 피해\n공격력",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2000 이상\n권장",
+      "anomalyMastery": "이상마 280",
+      "note": "대체 엔진 착용 시 딜 능력 크게 떨어짐"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "격파"
+    },
+    {
+     "name": "시시아",
+     "color": "#FFF2CC",
+     "faction": "도시 관리부",
+     "image": "images/portraits/602215afaf91.webp",
+     "factionImage": "images/factions/1ef5e34c086e.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,1,7,9,11",
+      "engines": "추적하는 송곳니[전엔]\n굴착기-붉은 축[앤톤]\n캐논 로터",
+      "set4": "여명의 꽃",
+      "set2": "스윙 재즈/달빛 기사",
+      "main4": "치명타 확률",
+      "main5": "전기 피해\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "치확, 치피\n공격력%\n관통 수치(후순위)",
+      "statTarget": "공 2100 이상\n권장",
+      "crit": "50 / 90\n(전엔)\n70 / 90\n(비전엔)",
+      "note": "시시아 본인의 고점은 4여명\n시드와 사용할 경우 치확을 최대한\n많이 확보할 것\n(전엔 57, 비전엔 82)"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      },
+      "main5": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "강공"
+    },
+    {
+     "name": "프로미아",
+     "color": "#FFF2CC",
+     "faction": "검은 가지",
+     "image": "images/portraits/140a7ea338d2.webp",
+     "factionImage": "images/factions/0dd1786c6f25.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9,7,7,11,9",
+      "engines": "삭월에 끊어지는 서리[전엔]\n감입 컴파일러[그레이스]\n감전 립글로스",
+      "set4": "수감자 수기",
+      "set2": "파에톤의 노래",
+      "main4": "이상 마스터리",
+      "main5": "얼음 피해\n공격력",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2200 이상\n권장",
+      "anomalyMastery": "이상마 300",
+      "note": "감입 컴파일러 고재련 시\n엔진 효율이 전엔과 비슷해짐"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "이상"
+    },
+    {
+     "name": "루시아",
+     "color": "#FFF2CC",
+     "faction": "괴담방",
+     "image": "images/portraits/ecb0a44104ae.webp",
+     "factionImage": "images/factions/809c542bd981.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "9,1,9,11,9",
+      "engines": "꿈을 빚는 용광로의 노래[전엔]\n흐느끼는 요람[리나]\n호전적인 꽝꽝이[루시]",
+      "set4": "달빛 기사의 칭송",
+      "set2": "운규 이야기\n스윙 재즈",
+      "main4": "체력",
+      "main5": "체력",
+      "main6": "체력",
+      "subStats": "체력%\n체력",
+      "statTarget": "체력 23000",
+      "note": "체력 24000 달성 시 최대 버프\n대체엔진 사용 시 23000 목표로\n4,5,6 디스크 전부 체력써도\n에너지 사용에 큰 무리 없음"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "지원"
+    },
+    {
+     "name": "S. 빌리",
+     "color": "#FFF2CC",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/88f691edc9c0.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "명파",
+      "skillLevels": "11,7,7,11,9",
+      "engines": "별빛 기사의 가면[전엔]\n푸른 물결의 솥\n기변의 큐브",
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래\n딱따구리 일렉트로",
+      "main4": "치명타 확률",
+      "main5": "물리 피해\n체력",
+      "main6": "체력",
+      "subStats": "치확, 치피\n체력%\n공격력%(후순위)",
+      "statTarget": "체력 16000",
+      "crit": "63 / 120\n(전엔)\n73 / 110\n(비전엔)",
+      "note": "추가 치확 계산법\n전엔 20%, 운규 12%"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "명파"
+    },
+    {
+     "name": "벨리나",
+     "color": "#FFF2CC",
+     "faction": "로스캘리퍼 외무전략국",
+     "image": "images/portraits/a30c0ddc8453.webp",
+     "factionImage": "images/factions/51d33b73346b.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "7,1,7,11,11",
+      "engines": "영롱한 금빛 마음[전엔]\n쌍둥이의 눈물\n둥둥 메아리",
+      "set4": "울부짖는 살롱",
+      "set2": "달빛 기사의 칭송",
+      "main4": "이상 마스터리",
+      "main5": "바람 피해\n관통률\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2200 이상\n권장",
+      "anomalyMastery": "이상마 340",
+      "note": "에너지 회복 주옵 엔진 착용 가능\n3.0 이벤트 엔진은 애매하니\n대체 엔진 사용 시 쌍둥이 제작을 추천"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "바람",
+     "role": "이상"
+    },
+    {
+     "name": "노르마",
+     "color": "#FFF2CC",
+     "faction": "로스캘리퍼 외무전략국",
+     "image": "images/portraits/c9b201a6ba19.webp",
+     "factionImage": "images/factions/51d33b73346b.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "1,1,9,11,9",
+      "engines": "수석 조수[전엔]\n헬파이어 기어[콜레다]\n스팀오븐",
+      "set4": "산림의 왕",
+      "set2": "스윙 재즈/달빛 기사\n딱따구리 일렉트로",
+      "main4": "치명타 확률",
+      "main5": "불 피해\n관통률\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2000 이상\n권장",
+      "crit": "치확 100\n(대체엔진 사용 시\n80 이상)",
+      "note": "대체 엔진 사용 시\n치확 80 이상 권장"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "격파"
+    },
+    {
+     "name": "야나기",
+     "color": "#FFF2CC",
+     "faction": "대공동 6과",
+     "image": "images/portraits/e89c463d1927.webp",
+     "factionImage": "images/factions/8a3d5cf90168.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "9,7,7,11,11",
+      "engines": "시류의 현자[전엔]\n감입 컴파일러[그레이스]\n쌍둥이의 눈물",
+      "set4": "카오스 재즈\n썬더 메탈",
+      "set2": "자유의 블루스\n복어 일렉트로",
+      "main4": "이상 마스터리",
+      "main5": "관통률\n전기 피해\n공격력",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2400 이상\n권장",
+      "anomalyMastery": "이상마 330",
+      "note": "픽뚫로 획득 가능"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "이상"
+    },
+    {
+     "name": "레미엘",
+     "color": "#FFF2CC",
+     "faction": "다야트 결사단",
+     "image": "images/portraits/4c4d6cfad900.webp",
+     "factionImage": "images/factions/5fda5e1fd1c4.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "11,1,7,11,11",
+      "engines": "돌아온 날개의 시[전엔]\n쌍둥이의 눈물",
+      "set4": "깃털에 얽힌 맹세",
+      "set2": "호르몬/고요별\n블루스/카재",
+      "main4": "이상 마스터리\n공격력",
+      "main5": "공격력",
+      "main6": "공격력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 3800 이상",
+      "anomalyMastery": "이상마 380",
+      "note": "쌍둥이 엔진 사용 시\n456 공공공 추천\n하지만 공격력 대신\n이상마를 더 챙겨도 됨"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "role": "이상"
+    },
+    {
+     "name": "리카온",
+     "color": "#D9EAD3",
+     "faction": "빅토리아 하우스키핑",
+     "image": "images/portraits/cdf51849eb43.webp",
+     "factionImage": "images/factions/70ec2e550e7c.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "9,7,9,9,9",
+      "engines": "구속된 자[전엔]\n스팀오븐",
+      "set4": "산림의 왕",
+      "set2": "달빛 기사의 칭송\n쇼크스타 디스코",
+      "main4": "치명타 확률\n이상 마스터리",
+      "main5": "얼음 피해\n공격력",
+      "main6": "충격력\n이상 장악력",
+      "subStats": "공격력%\n치확, 치피\n이상 마스터리",
+      "statTarget": "공 2000 이상\n권장",
+      "crit": "치확 50\n(산왕 착용 시만)",
+      "note": "일반적인 격파 세팅 > 산왕 4셋\n이상 파티 세팅 > 고요별 4셋"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "얼음",
+     "role": "격파"
+    },
+    {
+     "name": "11호",
+     "color": "#D9EAD3",
+     "faction": "오볼로스 소대",
+     "image": "images/portraits/26428b28b6d9.webp",
+     "factionImage": "images/factions/7d7cd5614729.webp",
+     "values": {
+      "role": "강공",
+      "skillLevels": "11,7,7,9,11",
+      "engines": "유황석[전엔]\n캐논 로터\n별빛 엔진",
+      "set4": "여명의 꽃",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래",
+      "main4": "치명타 확률",
+      "main5": "관통률\n공격력",
+      "main6": "공격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 3000 이상",
+      "crit": "80 / 120\n(치확 엔진)\n70 / 100\n(공퍼 엔진)",
+      "note": "치확은 최대한 많이 확보하면 좋음"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "강공"
+    },
+    {
+     "name": "콜레다",
+     "color": "#D9EAD3",
+     "faction": "벨로보그 중공업",
+     "image": "images/portraits/ca4365947976.webp",
+     "factionImage": "images/factions/ebf82aeb94fd.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "7,7,9,11,9",
+      "engines": "헬파이어 기어[전엔]\n스팀오븐",
+      "set4": "산림의 왕",
+      "set2": "쇼크스타 디스코\n달빛 기사의 칭송",
+      "main4": "치명타 확률",
+      "main5": "불 피해\n공격력\n관통률",
+      "main6": "충격력\n에너지 회복",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2000 이상\n권장",
+      "crit": "치확 50",
+      "note": "뉴비때 잠깐 쓰기 좋음"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "불",
+     "role": "격파"
+    },
+    {
+     "name": "니콜",
+     "color": "#D9D2E9",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/b435297d8c3d.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "1,1,7,7,7",
+      "engines": "보물함[전엔]\n호전적인 꽝꽝이[루시]\n내 맘대로 게임 볼",
+      "set4": "달빛 기사의 칭송",
+      "set2": "스윙 재즈",
+      "main4": "이상 마스터리\n공격력\n치명타 확률",
+      "main5": "에테르 피해\n공격력",
+      "main6": "에너지 회복",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2000 이상\n권장",
+      "note": "6돌파 시 파티 치확 15% 제공,\n하지만 6돌파 미만이어도 강공, 이상\n파티에서 범용적으로 사용하기 좋음"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      },
+      "set2": {
+       "bold": true
+      }
+     },
+     "element": "에테르",
+     "role": "지원"
+    },
+    {
+     "name": "루시",
+     "color": "#D9D2E9",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/d44a42caba7f.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "지원",
+      "skillLevels": "1,1,7,7,7",
+      "engines": "호전적인 꽝꽝이[전엔]\n내 맘대로 게임 볼",
+      "set4": "달빛 기사의 칭송\n고요 속의 별",
+      "set2": "스윙 재즈\n고요 속의 별",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복",
+      "subStats": "공격력%\n공격력",
+      "statTarget": "공 2500 ~ 2600",
+      "note": "2돌 이상부터 사용 추천\n강특 최종 레벨 11렙 도달 시\n공 2300까지 줄여도 됨"
+     },
+     "element": "불",
+     "role": "지원"
+    },
+    {
+     "name": "엔비",
+     "color": "#D9D2E9",
+     "faction": "교활한 토끼굴",
+     "image": "images/portraits/f95d87a2cfd0.webp",
+     "factionImage": "images/factions/4bf1b704a010.webp",
+     "values": {
+      "role": "격파",
+      "skillLevels": "7,7,9,9,9",
+      "engines": "헬파이어 기어[콜레다]\n데마라 배터리 II형[전엔]\n귀중한 화석 코어",
+      "set4": "산림의 왕",
+      "set2": "쇼크스타 디스코\n달빛 기사의 칭송",
+      "main4": "치명타 확률",
+      "main5": "전기 피해\n공격력",
+      "main6": "충격력",
+      "subStats": "치확, 치피\n공격력%",
+      "statTarget": "공 2000 이상\n권장",
+      "crit": "치확 50",
+      "note": "뉴비때 잠깐 쓰기 좋음"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      },
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "전기",
+     "role": "격파"
+    },
+    {
+     "name": "반인호",
+     "color": "#D9D2E9",
+     "faction": "운규산",
+     "image": "images/portraits/00434a7390a1.webp",
+     "factionImage": "images/factions/e518851b826f.webp",
+     "values": {
+      "role": "방어",
+      "skillLevels": "1,1,7,7,7",
+      "engines": "진괘를 담은 함[전엔]\n그 외에 공격력 or 에너지\n회복 주옵 엔진 사용 가능",
+      "set4": "이상한 나라의 눈토끼",
+      "set2": "고요 속의 별",
+      "main4": "공격력",
+      "main5": "공격력",
+      "main6": "에너지 회복",
+      "subStats": "공격력%\n공격력",
+      "statTarget": "공 3000 이상\n권장",
+      "note": "명파 파티 쌀먹 서포터\n방어 엔진 말고 주옵션만 보고\n공격력 or 에회 엔진 사용하는 게\n더 좋을 수 있음"
+     },
+     "styles": {
+      "set4": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "방어"
+    },
+    {
+     "name": "파이퍼",
+     "color": "#D9D2E9",
+     "faction": "칼리돈의 자손",
+     "image": "images/portraits/60e7573c171f.webp",
+     "factionImage": "images/factions/9ded0e70632a.webp",
+     "values": {
+      "role": "이상",
+      "skillLevels": "7,7,7,9,7",
+      "engines": "뛰뛰빵빵[전엔]\n쌍둥이의 눈물",
+      "set4": "송곳니 메탈\n자유의 블루스",
+      "set2": "블루스/카재\n파에톤의 노래",
+      "main4": "이상 마스터리",
+      "main5": "물리 피해\n공격력\n관통률",
+      "main6": "이상 장악력",
+      "subStats": "이상 마스터리\n공격력%",
+      "statTarget": "공 2200 이상\n권장",
+      "anomalyMastery": "이상마 300",
+      "note": "벨리나와 사용할 때는 송곳니 4셋 착용"
+     },
+     "styles": {
+      "engines": {
+       "bold": true
+      }
+     },
+     "element": "물리",
+     "role": "이상"
+    }
+   ]
+  },
+  {
+   "id": "whale",
+   "short": "악귀",
+   "title": "한정 캐릭터 악귀 세팅 (서폿 제외)",
+   "notes": [
+    "기준 : 명함전용엔진, 마을 스탯"
+   ],
+   "fields": [
+    {
+     "key": "set4",
+     "label": "4세트"
+    },
+    {
+     "key": "set2",
+     "label": "2세트"
+    },
+    {
+     "key": "statTarget",
+     "label": "주옵"
+    },
+    {
+     "key": "crit",
+     "label": "치명타"
+    },
+    {
+     "key": "note",
+     "label": "기타"
+    }
+   ],
+   "characters": [
+    {
+     "name": "제인",
+     "color": "#FFD966",
+     "image": "images/portraits/7182426cc66c.webp",
+     "values": {
+      "set4": "송곳니 메탈",
+      "set2": "블루스/카재\n파에톤의 노래",
+      "statTarget": "공 2600\n이상마 470+",
+      "note": "1돌 시 5번 주옵\n관통 추천"
+     },
+     "element": "물리",
+     "role": "이상",
+     "faction": "형사특수팀",
+     "factionImage": "images/factions/d10dfa94482c.webp"
+    },
+    {
+     "name": "앨리스",
+     "color": "#FFD966",
+     "image": "images/portraits/eea80693fb21.webp",
+     "values": {
+      "set4": "송곳니 메탈",
+      "set2": "파에톤의 노래",
+      "statTarget": "공 3100\n이상마 370+",
+      "note": "레미엘과 사용 시\n5번 공퍼 비추천"
+     },
+     "element": "물리",
+     "role": "이상",
+     "faction": "괴담방",
+     "factionImage": "images/factions/0852f98bd073.webp"
+    },
+    {
+     "name": "엽빛나",
+     "color": "#FFD966",
+     "image": "images/portraits/76e4ae2247a1.webp",
+     "values": {
+      "set4": "물빛 노랫소리",
+      "set2": "나뭇가지 검의 노래\n호르몬/고요별\n복어 일렉트로",
+      "statTarget": "공 3200\n공 3700\n(5번 주옵 공퍼)",
+      "crit": "50 / 220\n(4번 주옵 치피)",
+      "note": "1돌 시 5번 주옵\n공퍼 or 물피"
+     },
+     "element": "물리",
+     "role": "강공",
+     "faction": "운규산",
+     "factionImage": "images/factions/e518851b826f.webp"
+    },
+    {
+     "name": "S. 빌리",
+     "color": "#FFD966",
+     "image": "images/portraits/cfcf950a9684.webp",
+     "values": {
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래",
+      "statTarget": "관입력 2500",
+      "crit": "65 / 170"
+     },
+     "element": "물리",
+     "role": "명파",
+     "faction": "교활한 토끼굴",
+     "factionImage": "images/factions/4bf1b704a010.webp"
+    },
+    {
+     "name": "버니스",
+     "color": "#E06666",
+     "image": "images/portraits/797bc9fc77f3.webp",
+     "values": {
+      "set4": "카오스 재즈\n자유의 블루스",
+      "set2": "달빛 기사/스윙 재즈",
+      "statTarget": "공 3100\n이상마 380+",
+      "note": "공퍼/이상마 고르게 배분할 것\n레미엘과 사용 시\n5번 공퍼 비추천"
+     },
+     "element": "불",
+     "role": "이상",
+     "faction": "칼리돈의 자손",
+     "factionImage": "images/factions/9ded0e70632a.webp"
+    },
+    {
+     "name": "이블린",
+     "color": "#E06666",
+     "image": "images/portraits/1a67ec9c4a4c.webp",
+     "values": {
+      "set4": "호르몬 펑크\n복어 일렉트로",
+      "set2": "나뭇가지 검의 노래\n고요 속의 별\n복어 일렉트로",
+      "statTarget": "공 3100\n공 3600\n(5번 주옵 공퍼)",
+      "crit": "75 / 170",
+      "note": "이라아 조합에서는\n5번 디스크 주옵 관통률\n다이아린과 사용 시 복어 4셋"
+     },
+     "element": "불",
+     "role": "강공",
+     "faction": "스타즈 오브 리라",
+     "factionImage": "images/factions/a24a0d686f57.webp"
+    },
+    {
+     "name": "오피",
+     "color": "#E06666",
+     "image": "images/portraits/6679ba216b16.webp",
+     "values": {
+      "set4": "그림자처럼 함께",
+      "set2": "달빛 기사/스윙 재즈",
+      "statTarget": "공 3000",
+      "crit": "43 / 150",
+      "note": "6번 에너지 회복 주옵 기준임"
+     },
+     "element": "불",
+     "role": "강공",
+     "faction": "오볼로스 소대",
+     "factionImage": "images/factions/7d7cd5614729.webp"
+    },
+    {
+     "name": "반악",
+     "color": "#E06666",
+     "image": "images/portraits/87456f0ff665.webp",
+     "values": {
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래",
+      "statTarget": "관입력 2500",
+      "crit": "65 / 170"
+     },
+     "element": "불",
+     "role": "명파",
+     "faction": "검은가지",
+     "factionImage": "images/factions/0dd1786c6f25.webp"
+    },
+    {
+     "name": "피닉스",
+     "color": "#E06666",
+     "image": "images/portraits/cd35ef9d6764.webp",
+     "values": {
+      "set4": "자유의 블루스",
+      "set2": "파에톤의 노래",
+      "statTarget": "공 2600\n이상마 400+",
+      "note": "2돌 이상 시 5번 주옵\n관통률 추천\n보스 방어력 기준으로 설정"
+     },
+     "element": "불",
+     "role": "이상",
+     "faction": "검은가지",
+     "factionImage": "images/factions/0dd1786c6f25.webp"
+    },
+    {
+     "name": "선브링어",
+     "color": "#E06666",
+     "image": "images/portraits/74f85cfaecc9.webp",
+     "values": {
+      "set4": "별의 비석\n가시 돋친 장미",
+      "set2": "딱따구리 일렉트로\n가시 돋친 장미\n불지옥 메탈\n복어 일렉트로",
+      "statTarget": "장미 2셋\n방 2850+\n복어 or 불지옥\n방 2750+",
+      "crit": "치확 128",
+      "note": "5번 불피증 , 관통 , 방퍼\n불피증 효율이 약간 우세\n방퍼 + 2셋장미 3100+"
+     },
+     "element": "불",
+     "role": "단조",
+     "faction": "로스캘리퍼",
+     "factionImage": "images/factions/d4cea2217e09.webp"
+    },
+    {
+     "name": "엘렌",
+     "color": "#9FC5E8",
+     "image": "images/portraits/fee752288cc0.webp",
+     "values": {
+      "set4": "딱따구리 일렉트로\n복어 일렉트로",
+      "set2": "복어 일렉트로\n호르몬/고요별",
+      "statTarget": "공 3400\n공 3900\n(5번 주옵 공퍼)",
+      "crit": "80 / 120\n68 / 140\n(1돌)",
+      "note": "다이아린과 사용 시 복어 4셋"
+     },
+     "element": "얼음",
+     "role": "강공",
+     "faction": "빅토리아 하우스키핑",
+     "factionImage": "images/factions/70ec2e550e7c.webp"
+    },
+    {
+     "name": "미야비",
+     "color": "#9FC5E8",
+     "image": "images/portraits/a0870eec470f.webp",
+     "values": {
+      "set4": "나뭇가지 검의 노래",
+      "set2": "복어 일렉트로\n호르몬/고요별\n딱따구리 일렉트로",
+      "statTarget": "공 3100\n(456 치관공)\n공 3600\n(456 공관공)",
+      "crit": "80 / 130\n65 / 130\n(2돌)",
+      "note": "치명타 피해 대신 공격력이나 이상마 등을 더 챙겨도 좋음\n(유즈하와 조합 시)"
+     },
+     "element": "얼음",
+     "role": "이상",
+     "faction": "대공동 6과",
+     "factionImage": "images/factions/8a3d5cf90168.webp"
+    },
+    {
+     "name": "휴고",
+     "color": "#9FC5E8",
+     "image": "images/portraits/270b2b16776e.webp",
+     "values": {
+      "set4": "호르몬 펑크\n복어 일렉트로",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n호르몬/고요별",
+      "statTarget": "공 3600\n공 3100\n(복어 4셋)",
+      "crit": "88 / 140\n76 / 160\n(1돌)",
+      "note": "복어 4셋 사용 시\n5번 주옵 관통률\n만치확(마을 기준 88)에\n최대한 가깝게 세팅"
+     },
+     "element": "얼음",
+     "role": "강공",
+     "faction": "모킹 버드",
+     "factionImage": "images/factions/06ef4a1b5242.webp"
+    },
+    {
+     "name": "이드하리",
+     "color": "#9FC5E8",
+     "image": "images/portraits/f267cee0ba09.webp",
+     "values": {
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래",
+      "statTarget": "관입력 2500",
+      "crit": "65 / 170"
+     },
+     "element": "얼음",
+     "role": "명파",
+     "faction": "괴담방",
+     "factionImage": "images/factions/809c542bd981.webp"
+    },
+    {
+     "name": "프로미아",
+     "color": "#9FC5E8",
+     "image": "images/portraits/7196f17eb507.webp",
+     "values": {
+      "set4": "수감자 수기",
+      "set2": "파에톤의 노래\n블루스/카재",
+      "statTarget": "공 2600\n이상마 350+\n이상마 380+\n(2블루스/카재)"
+     },
+     "element": "얼음",
+     "role": "이상",
+     "faction": "검은 가지",
+     "factionImage": "images/factions/0dd1786c6f25.webp"
+    },
+    {
+     "name": "시그리드",
+     "color": "#9FC5E8",
+     "image": "images/portraits/76844f79cfa9.webp",
+     "values": {
+      "set4": "여명의 꽃\n호르몬 펑크",
+      "set2": "복어 일렉트로\n나뭇가지 검의 노래",
+      "statTarget": "공 3200\n(4번 치피)\n공 3700\n(4번 공퍼)",
+      "crit": "33 / 220\n(4번 치피)\n33 / 170\n(4번 공퍼)",
+      "note": "치확 부옵 6줄만 채우면\n만 치확 달성\n4번 주옵은 부옵 좋은 걸로 택1"
+     },
+     "element": "얼음",
+     "role": "강공",
+     "faction": "로스캘리퍼 공역순찰국",
+     "factionImage": "images/factions/b14549fad60c.webp"
+    },
+    {
+     "name": "주연",
+     "color": "#D5A6BD",
+     "image": "images/portraits/3c36ae7a226b.webp",
+     "values": {
+      "set4": "새벽녘 여행기\n카오스 메탈\n복어 일렉트로",
+      "set2": "나뭇가지 검의 노래\n호르몬/고요별",
+      "statTarget": "공 3100\n공 3500~3800\n(5번 주옵 공퍼)",
+      "crit": "40 / 240\n55 / 180\n(유황석)",
+      "note": "다이아린과 사용 시 복어 4셋"
+     },
+     "element": "에테르",
+     "role": "강공",
+     "faction": "형사특수팀",
+     "factionImage": "images/factions/0f637b601cfc.webp"
+    },
+    {
+     "name": "비비안",
+     "color": "#D5A6BD",
+     "image": "images/portraits/595810269af8.webp",
+     "values": {
+      "set4": "파에톤의 노래",
+      "set2": "자유의 블루스\n카오스 재즈",
+      "statTarget": "공 2400\n이상마 500+",
+      "note": "공격력보단\n이상마 위주로 파밍"
+     },
+     "element": "에테르",
+     "role": "이상",
+     "faction": "모킹 버드",
+     "factionImage": "images/factions/06ef4a1b5242.webp"
+    },
+    {
+     "name": "의현",
+     "color": "#D5A6BD",
+     "image": "images/portraits/3d95219ab8b0.webp",
+     "values": {
+      "set4": "운규 이야기",
+      "set2": "나뭇가지 검의 노래",
+      "statTarget": "관입력 2500",
+      "crit": "65 / 170\n55 / 190\n(1돌)"
+     },
+     "element": "에테르",
+     "role": "명파",
+     "faction": "운규산",
+     "factionImage": "images/factions/e518851b826f.webp"
+    },
+    {
+     "name": "아리아",
+     "color": "#D5A6BD",
+     "image": "images/portraits/5125dede0117.webp",
+     "values": {
+      "set4": "파에톤의 노래\n빛의 아리아",
+      "set2": "파에톤의 노래\n블루스/카재",
+      "statTarget": "공 2600\n이상마 350+\n이상마 380+\n(2블루스/카재)",
+      "note": "딜 고점은 4파에톤 > 4아리아\n공퍼/이상마 고르게 배분할 것\n(AOD 풀파티 기준)"
+     },
+     "element": "에테르",
+     "role": "이상",
+     "faction": "AOD",
+     "factionImage": "images/factions/dc73e80c6ba4.webp"
+    },
+    {
+     "name": "피로이스",
+     "color": "#D5A6BD",
+     "image": "images/portraits/c165c4d96dd6.webp",
+     "values": {
+      "set4": "새벽녘 여행기",
+      "set2": "복어 일렉트로\n나뭇가지 검의 노래",
+      "statTarget": "공 3500\n공 4000\n(5번 주옵 공퍼)",
+      "crit": "72 / 130",
+      "note": "*6번 시네마 공개 시\n변경될 수 있음"
+     },
+     "element": "에테르",
+     "role": "강공",
+     "faction": "파에톤",
+     "factionImage": "images/factions/b20d0aed3cba.webp"
+    },
+    {
+     "name": "야나기",
+     "color": "#6FA8DC",
+     "image": "images/portraits/280623097cb3.webp",
+     "values": {
+      "set4": "카오스 재즈\n썬더 메탈",
+      "set2": "자유의 블루스\n복어 일렉트로",
+      "statTarget": "공 2800\n이상마 430+\n이상마 400+\n(2복어)",
+      "note": "공격력보단\n이상마 위주로 파밍"
+     },
+     "element": "전기",
+     "role": "이상",
+     "faction": "대공동 6과",
+     "factionImage": "images/factions/8a3d5cf90168.webp"
+    },
+    {
+     "name": "하루마사",
+     "color": "#6FA8DC",
+     "image": "images/portraits/6e182c019520.webp",
+     "values": {
+      "set4": "썬더 메탈\n그림자처럼 함께\n복어 일렉트로",
+      "set2": "나뭇가지 검의 노래\n호르몬/고요별",
+      "statTarget": "공 3000\n공 3500~4000\n(5번 주옵 공퍼)",
+      "crit": "55 / 220\n63 / 160\n(유황석+그림자)",
+      "note": "다이아린과 사용 시 복어 4셋"
+     },
+     "element": "전기",
+     "role": "강공",
+     "faction": "대공동 6과",
+     "factionImage": "images/factions/8a3d5cf90168.webp"
+    },
+    {
+     "name": "0호 엔비",
+     "color": "#6FA8DC",
+     "image": "images/portraits/f56314e9540f.webp",
+     "values": {
+      "set4": "그림자처럼 함께",
+      "set2": "나뭇가지 검의 노래\n호르몬/고요별",
+      "statTarget": "공 3100\n공 3600\n(5번 주옵 공퍼)",
+      "crit": "78 / 170\n66 / 200\n(2돌)"
+     },
+     "element": "전기",
+     "role": "강공",
+     "faction": "방위군 실버 소대",
+     "factionImage": "images/factions/43e9ab707c5a.webp"
+    },
+    {
+     "name": "시드",
+     "color": "#6FA8DC",
+     "image": "images/portraits/2433f86b3888.webp",
+     "values": {
+      "set4": "고요 속의 별",
+      "set2": "딱따구리 일렉트로\n나뭇가지 검의 노래\n호르몬/고요별",
+      "statTarget": "공 3100\n공 3600\n(5번 주옵 공퍼)",
+      "crit": "85 / 160",
+      "note": "만치확(마을 기준 85)에\n최대한 가깝게 세팅"
+     },
+     "element": "전기",
+     "role": "강공",
+     "faction": "오볼로스 소대",
+     "factionImage": "images/factions/7d7cd5614729.webp"
+    },
+    {
+     "name": "시시아",
+     "color": "#6FA8DC",
+     "image": "images/portraits/f4c09893d1f0.webp",
+     "values": {
+      "set4": "여명의 꽃",
+      "set2": "달빛 기사/스윙 재즈",
+      "statTarget": "공 2600\n공 3100\n(5번 주옵 공퍼)",
+      "crit": "57 / 130",
+      "note": "만치확(마을 기준 57)에\n최대한 가깝게 세팅"
+     },
+     "element": "전기",
+     "role": "강공",
+     "faction": "도시 관리부",
+     "factionImage": "images/factions/1ef5e34c086e.webp"
+    },
+    {
+     "name": "클라렛",
+     "color": "#6FA8DC",
+     "image": "images/portraits/da7c88cb49b1.webp",
+     "values": {
+      "set4": "가시 돋친 장미",
+      "set2": "복어 일렉트로",
+      "statTarget": "방 2650",
+      "crit": "치확 128",
+      "note": "치확 15점, 방어력 15점,\n치피 10점 기준 세팅"
+     },
+     "element": "전기",
+     "role": "단조",
+     "faction": "로스캘리퍼 플린트 공방",
+     "factionImage": "images/factions/bddc3ab3a379.webp"
+    },
+    {
+     "name": "벨리나",
+     "color": "#93C47D",
+     "image": "images/portraits/b81e682b916d.webp",
+     "values": {
+      "set4": "울부짖는 살롱",
+      "set2": "달빛 기사/스윙 재즈",
+      "statTarget": "공 2600\n이상마 410+",
+      "note": "공퍼/이상마 고르게 배분할 것"
+     },
+     "element": "바람",
+     "role": "이상",
+     "faction": "로스캘리퍼 외무전략국",
+     "factionImage": "images/factions/51d33b73346b.webp"
+    },
+    {
+     "name": "세베리안",
+     "color": "#93C47D",
+     "image": "images/portraits/33849db82386.webp",
+     "values": {
+      "set4": "여명의 꽃",
+      "set2": "복어 일렉트로\n나뭇가지 검의 노래",
+      "statTarget": "공 2800\n공 3300\n(5번 주옵 공퍼)",
+      "crit": "80 / 190",
+      "note": "만치확(마을 기준 80)에\n최대한 가깝게 세팅"
+     },
+     "element": "바람",
+     "role": "강공",
+     "faction": "도시 관리부",
+     "factionImage": "images/factions/1ef5e34c086e.webp"
+    },
+    {
+     "name": "레미엘",
+     "color": "#FFAEAD",
+     "image": "images/portraits/e2b1b7f9571a.webp",
+     "values": {
+      "set4": "깃털에 얽힌 맹세",
+      "set2": "블루스/카재",
+      "statTarget": "공 4000\n이상마 475+",
+      "note": "공격력 4000 찍으면\n이상마만 유일한 유효부옵임"
+     },
+     "role": "이상",
+     "faction": "다야트 결사단",
+     "factionImage": "images/factions/5fda5e1fd1c4.webp"
+    }
+   ]
+  }
+ ]
+}
