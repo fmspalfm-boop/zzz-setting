@@ -68,10 +68,10 @@ img{display:block}
 /* ── 캐릭터 목록 ── */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:10px;padding:10px 16px 24px}
 .card{background:var(--card);border-radius:var(--r);overflow:hidden;border:1px solid var(--line);text-align:left;
-  display:flex;flex-direction:column;transition:transform .12s}
+  display:flex;flex-direction:column;justify-content:flex-start;transition:transform .12s}
 .card:active{transform:scale(.97)}
-.card .pic{aspect-ratio:1;background:var(--c,#ddd);position:relative}
-.card .pic img{width:100%;height:100%;object-fit:cover}
+.card .pic{aspect-ratio:1/1;min-height:0;flex:none;overflow:hidden;background:var(--c,#ddd);position:relative}
+.card .pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top}
 .card .emblem{position:absolute;right:4px;bottom:4px;width:24px;height:24px;border-radius:50%;background:rgba(22,22,26,.75);padding:2px}
 .card .emblem img{width:100%;height:100%;object-fit:contain}
 .card .meta{padding:7px 8px 9px;border-top:4px solid var(--c,#ddd)}
@@ -167,7 +167,7 @@ footer a{color:inherit}
 
 <script>
 "use strict";
-const APP_VERSION = "v0.4";
+const APP_VERSION = "v0.5";
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const lines = s => String(s || "").split("\n").map(t => t.trim()).filter(Boolean);
